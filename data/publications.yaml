@@ -1,14 +1,22 @@
 # Publications, newest first. Add new papers at the TOP.
-# Fields: num (number), year, title, authors (* = corresponding), journal, doi, image (optional),
+# Fields: num (number), year, title, authors (* only on T. Giovannini, when he is corresponding; never on other authors), journal, doi, image (optional),
 #         areas (list of research-area slugs, at most 3, main one first; if missing they are guessed from the title)
 #         arxiv (optional, arXiv id like 2510.12731: adds an "arXiv" button)
 #         data (optional, Zenodo DOI like 10.5281/zenodo.24056364: adds a "Data" button)
 #         code (optional, full URL of the repository, e.g. GitHub: adds a "Code" button)
+- num: 97
+  year: 2026
+  title: Electro–Organocatalytic SOMO Activation for Enantioselective Radical–Polar Crossover Reactions
+  authors: M. Laktsevich-Iskryk, L. Latini, M. Fokin, R. K. Mallick, A. C. S. Carvalho, T. Giovannini, M. Ošeka, D. Mazzarella
+  journal: Angew. Chem. Int. Ed., 2026, e1283810
+  doi: 10.1002/anie.1283810
+  areas: [electronic-structure]
+  image: /img/site/toc/pub-097-20261210173734.png
 - num: 96
   year: 2026
   title: Theoretical Foundations of Goldene Plasmonics
   authors: J. Aragón Sánchez, D. Corona, T. Giovannini*, O. Pulci, M. Palummo
-  journal: Nano Lett., 2026, ASAP
+  journal: Nano Lett., 2026, 26, 16370-16376
   doi: 10.1021/acs.nanolett.6c03775
   areas: [nanoplasmonics, electronic-structure, computational-spectroscopy]
   data: 10.5281/zenodo.24054933

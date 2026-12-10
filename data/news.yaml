@@ -2,6 +2,16 @@
 # Fields: id (anchor, any unique text), year, category (Papers | Talks & events | Awards & honours | Group | Other),
 #         title, summary (one or two sentences, shown on cards), body (HTML, optional),
 #         image (path under static/, optional), link (external URL, optional), featured (true/false, optional)
+- id: angewandte-somo-2026
+  year: 2026
+  category: Papers
+  title: Paper @ Angewandte Chemie
+  summary: Our paper in collaboration with D. Mazzarella on electro–organocatalytic SOMO activation is out
+    @Angew. Chem. Int. Ed.
+  body: <p>Our paper in collaboration with D. Mazzarella on electro–organocatalytic SOMO activation is out
+    @Angew. Chem. Int. Ed.</p>
+  image: /img/site/toc/pub-097-20261210173734.png
+  link: https://doi.org/10.1002/anie.1283810
 - id: sapienza-seminar-2026
   year: 2026
   category: Talks & events
@@ -31,8 +41,8 @@
   year: 2026
   category: Papers
   title: Paper @ Nano Letters
-  summary: Our paper on the Theoretical Foundations of Golden Plasmonics is out open access @Nano Lett
-  body: <p>Our paper on the Theoretical Foundations of Golden Plasmonics is out open access @Nano Lett</p>
+  summary: Our paper on the Theoretical Foundations of Goldene Plasmonics is out open access @Nano Lett
+  body: <p>Our paper on the Theoretical Foundations of Goldene Plasmonics is out open access @Nano Lett</p>
   image: /img/ff7d46418ac6.png
   link: https://doi.org/10.1021/acs.nanolett.6c03775
 - id: h.skzshz5r9bv5_l
