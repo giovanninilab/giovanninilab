@@ -1043,3 +1043,17 @@ html { scroll-behavior: smooth; }
 
 /* Software page: license badge next to the code name */
 .sw-license { display: inline-block; vertical-align: middle; margin-left: 10px; padding: 3px 11px; border-radius: 999px; background: #e8f3ec; color: #2e7d4f; font-family: Roboto, sans-serif; font-size: 9pt; font-weight: 700; letter-spacing: 1px; }
+
+/* home: latest papers and funding scroll sideways on tablets/phones, like the news */
+@media (max-width: 900px) {
+  .hm-pubs-grid, .hm-funding .fd-grid {
+    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc((100% - 16px) / 2);
+    gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+    padding: 6px 2px 18px;
+  }
+  .hm-pubs-grid::-webkit-scrollbar, .hm-funding .fd-grid::-webkit-scrollbar { display: none; }
+  .hm-pubs-grid > *, .hm-funding .fd-grid > * { scroll-snap-align: start; }
+}
+@media (max-width: 600px) {
+  .hm-pubs-grid, .hm-funding .fd-grid { grid-auto-columns: 85%; }
+}
