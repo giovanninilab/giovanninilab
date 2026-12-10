@@ -1,0 +1,67 @@
+{{/* Profile page of a group member. Context: the person page. */}}
+{{ $first := index (split .Title " ") 0 }}
+{{ $news := slice }}
+{{ range site.Data.news }}{{ if in (printf "%s %s" .title .summary) $first }}{{ $news = $news | append . }}{{ end }}{{ end }}
+
+<section class="ar-head pr-head">
+  <div class="rs-wrap pr-head-grid">
+    <span class="pr-photo"><img src="{{ .Params.photo }}" alt="{{ .Title }}"></span>
+    <div>
+      <p class="ar-crumb"><a href="/people/">← People</a></p>
+      <h1 class="ar-title">{{ .Title }}</h1>
+      <p class="pr-role">{{ .Params.role }}{{ with .Params.project }} <span class="pp-badge">{{ . }}</span>{{ end }}</p>
+      {{ with .Params.field }}<p class="pr-line">{{ . }}</p>{{ end }}
+      <p class="pr-line">{{ .Params.affiliation }}</p>
+      <ul class="pr-contact">
+        {{ with .Params.office }}<li><span>Office</span>{{ . }}</li>{{ end }}
+        {{ with .Params.phone }}<li><span>Phone</span>{{ . }}</li>{{ end }}
+        {{ range .Params.email }}<li><span>Mail</span>{{ . }}</li>{{ end }}
+      </ul>
+      {{ with .Params.links }}
+      <p class="pr-links">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</p>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+<section class="pr-body">
+  <div class="rs-wrap pr-body-grid">
+    <div>
+      {{ with .Params.experience }}
+      <h2 class="ar-h2">Professional experience</h2>
+      <ol class="pr-timeline">{{ range . }}<li><span class="pr-when">{{ .when }}</span><strong>{{ .what }}</strong><span>{{ .where }}</span></li>{{ end }}</ol>
+      {{ end }}
+      {{ with .Params.education }}
+      <h2 class="ar-h2">Education</h2>
+      <ol class="pr-timeline">{{ range . }}<li><span class="pr-when">{{ .when }}</span><strong>{{ .what }}</strong><span>{{ .where }}</span></li>{{ end }}</ol>
+      {{ end }}
+      {{ .Content }}
+    </div>
+    <aside>
+      {{ with .Params.honors }}
+      <div class="pr-box">
+        <h3>Awards &amp; honours</h3>
+        <ul class="pr-honors">{{ range . }}<li><b>{{ .when }}</b>{{ .what }}</li>{{ end }}</ul>
+        {{ with $.GetPage "awards" }}<p class="pr-all"><a href="{{ .RelPermalink }}">All awards &amp; honours →</a></p>{{ end }}
+      </div>
+      {{ end }}
+      {{ if .IsSection }}
+      <div class="pr-more">
+        {{ range .Pages }}{{ if ne .File.ContentBaseName "awards" }}
+        <a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>Open the page →</span></a>
+        {{ end }}{{ end }}
+      </div>
+      {{ end }}
+    </aside>
+  </div>
+</section>
+
+{{ with $news }}
+<section class="hm-news ar-news">
+  <div class="rs-wrap">
+    <p class="rs-eyebrow">From the news</p>
+    <h2 class="rs-h2">{{ $first }} in the news</h2>
+    <div class="ar-news-grid">{{ range first 3 . }}{{ partial "news-card.html" . }}{{ end }}</div>
+  </div>
+</section>
+{{ end }}

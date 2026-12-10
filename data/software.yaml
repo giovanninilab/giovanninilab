@@ -1,0 +1,50 @@
+# Software page (and the Software section of the Research page).
+# Two groups:
+#   developed: codes we develop. Fields: name, role, summary (one sentence, currently not shown), text, license (optional, badge), logo (optional),
+#              links (list of {label, url}), pubs (code papers, publication numbers from data/publications.yaml)
+#   contributed: codes we contribute / contributed to. Fields: name, logos (list), text (optional, not used now), links,
+#              until (optional: year our development ended; shown as a badge and as "(until YEAR)" on Research)
+# "pubs" are shown after the description, one per line, as internal links to /publications/#pub-N.
+developed:
+  - name: "plasmonX"
+    role: "Developers"
+    license: "GPLv3"
+    logo: "/img/site/software/plasmonx-logo.png"
+    summary: "Our open-source code for nanoplasmonics, implementing the atomistic ωFQ and ωFQFμ models."
+    text: "An open-source code for nanoplasmonics, which implements the fully atomistic frequency-dependent fluctuating charges (ωFQ) and fluctuating dipoles (ωFQFμ) models, together with implicit Boundary Element Method (BEM) descriptions in the DPCM and IEFPCM variants, within the quasi-static approximation."
+    links:
+      - label: "GitHub"
+        url: "https://github.com/plasmonX/plasmonX"
+      - label: "Website"
+        url: "https://plasmonx.readthedocs.io"
+    pubs: [83]
+  - name: "eT"
+    role: "Developers"
+    license: "GPLv3"
+    logo: "/img/site/software/et-logo.svg"
+    summary: "Electronic structure program with coupled cluster and multilevel methods, to which we contribute multilevel and polarizable embedding approaches."
+    text: "An open-source electronic structure code with wave function-based methods and density functional theory, together with multiscale and multilevel approaches."
+    links:
+      - label: "GitLab"
+        url: "https://gitlab.com/eT-program/eT"
+      - label: "Website"
+        url: "https://www.etprogram.org"
+    pubs: [85, 22]
+contributed:
+  - name: "OpenMolcas"
+    logos: ["/img/site/software/openmolcas.png"]
+    links:
+      - label: "GitLab"
+        url: "https://gitlab.com/Molcas/OpenMolcas"
+  - name: "SCM / ADF"
+    logos: ["/img/site/software/scm.svg"]
+    links:
+      - label: "scm.com"
+        url: "https://www.scm.com"
+  - name: "LSDalton / PCMSolver"
+    logos: ["/img/site/software/lsdalton.jpg", "/img/site/software/pcmsolver.jpg"]
+    links:
+      - label: "LSDalton · GitLab"
+        url: "https://gitlab.com/dalton/lsdalton"
+      - label: "PCMSolver · GitHub"
+        url: "https://github.com/PCMSolver/pcmsolver"

@@ -1,0 +1,51 @@
+{{ define "main" }}
+{{ $members := where .Pages.ByWeight "Params.group" "!=" nil }}
+{{ partial "page-banner.html" . }}
+
+<section class="pp-list">
+  <div class="rs-wrap">
+  {{ range .Params.groups }}
+    {{ $ps := where $members "Params.group" .key }}
+    {{ if $ps }}
+    <h2 class="pp-group">{{ .name }}</h2>
+    <div class="pp-grid{{ if eq .key "pi" }} pp-grid-pi{{ end }}">
+      {{ range $ps }}
+      <a class="pp-card{{ if eq .Params.group "pi" }} pp-card-pi{{ end }}" href="{{ .RelPermalink }}">
+        <span class="pp-photo"><img src="{{ .Params.listPhoto | default .Params.photo }}" alt="{{ .Title }}" loading="lazy"></span>
+        <span class="pp-info">
+          <span class="pp-name">{{ .Title }}</span>
+          <span class="pp-role">{{ .Params.role }}</span>
+          {{ with .Params.field }}<span class="pp-sub">{{ . }}</span>{{ end }}
+          {{ with .Params.project }}<span class="pp-badge">{{ . }}</span>{{ end }}
+          {{ if eq .Params.group "pi" }}
+            <span class="pp-contact">
+              {{ with .Params.office }}<span><b>Office</b>{{ . }}, Department of Physics</span>{{ end }}
+              {{ with .Params.phone }}<span><b>Phone</b>{{ . }}</span>{{ end }}
+              {{ with .Params.email }}<span><b>Email</b>{{ replace (index . 0) "(at)" "@" }}</span>{{ end }}
+            </span>
+          {{ end }}
+          <span class="nc-more">View profile →</span>
+        </span>
+      </a>
+      {{ end }}
+    </div>
+    {{ end }}
+  {{ end }}
+
+  {{ with .Params.former }}
+    <h2 class="pp-group">Former members</h2>
+    <ul class="pp-former">
+      {{ range . }}<li><strong>{{ .name }}</strong> <span>{{ .role }}</span></li>{{ end }}
+    </ul>
+  {{ end }}
+
+    <div class="pp-join">
+      <div>
+        <h3>Want to join us?</h3>
+        <p>We are always happy to hear from motivated students and postdocs in theoretical and computational physics, chemistry and materials science.</p>
+      </div>
+      <a class="hm-btn" href="mailto:tommaso.giovannini@uniroma2.it?subject=Joining%20the%20Giovannini%20Lab">Write to us →</a>
+    </div>
+  </div>
+</section>
+{{ end }}

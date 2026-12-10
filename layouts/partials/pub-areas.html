@@ -1,0 +1,12 @@
+{{/* Research-area slugs of a publication: its explicit `areas`, or guessed from
+     the title with the areas' newsKeywords. Usage: partial "pub-areas.html" $pub */}}
+{{ $tags := slice }}
+{{ if .areas }}{{ $tags = .areas }}{{ else }}
+  {{ $t := lower .title }}
+  {{ range (site.GetPage "/research").Pages.ByWeight }}
+    {{ $slug := .File.ContentBaseName }}{{ $hit := false }}
+    {{ range .Params.newsKeywords }}{{ if in $t (lower .) }}{{ $hit = true }}{{ end }}{{ end }}
+    {{ if $hit }}{{ $tags = $tags | append $slug }}{{ end }}
+  {{ end }}
+{{ end }}
+{{ return $tags }}

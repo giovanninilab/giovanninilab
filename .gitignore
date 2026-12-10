@@ -1,0 +1,19 @@
+# Output di Hugo (lo genera GitHub)
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Materiale di lavoro: resta in Dropbox, non va su GitHub
+_raw/
+_tools/
+NOTE_PROGETTO.md
+STILE_TESTI.md
+README.md
+
+# File di sistema e temporanei
+__pycache__/
+*.pyc
+.DS_Store
+*~
+*.swp
+backup-dns*.txt

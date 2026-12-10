@@ -1,0 +1,87 @@
+{{ define "main" }}
+{{ $areas := .CurrentSection.Pages.ByWeight }}
+{{ $news := partial "area-news.html" . }}
+{{ $slug := .File.ContentBaseName }}{{ $npubs := 0 }}
+{{ range site.Data.publications }}{{ if in (partial "pub-areas.html" .) $slug }}{{ $npubs = add $npubs 1 }}{{ end }}{{ end }}
+{{ $idx := 0 }}{{ range $i, $p := $areas }}{{ if eq $p $ }}{{ $idx = $i }}{{ end }}{{ end }}
+
+<section class="ar-head">
+  <div class="rs-wrap ar-head-grid">
+    <div>
+      <p class="ar-crumb"><a href="/research/">← Research</a></p>
+      <h1 class="ar-title">{{ .Title }}</h1>
+      <p class="ar-lead">{{ .Params.summary }}</p>
+    </div>
+    <figure class="ar-fig">
+      <img src="{{ .Params.image }}" alt="{{ .Params.caption }}">
+      {{ with .Params.figref }}<figcaption><span class="rs-figref">From <a href="https://doi.org/{{ $.Params.figdoi }}" target="_blank" rel="noopener">{{ . }} ↗</a></span></figcaption>{{ end }}
+    </figure>
+  </div>
+</section>
+
+<nav class="rs-strip" aria-label="Research areas">
+  <div class="rs-strip-in">
+    {{ range $areas }}
+    <a href="{{ .RelPermalink }}"{{ if eq . $ }} class="on" aria-current="page"{{ end }}>
+      <span class="rs-strip-ico"><img src="{{ .Params.image }}" alt=""></span>
+      <span>{{ .Params.short | default .Title }}</span>
+    </a>
+    {{ end }}
+  </div>
+</nav>
+
+<section class="ar-body">
+  <div class="rs-wrap ar-body-grid">
+    <div class="ar-text">
+      <h2 class="ar-h2">Overview</h2>
+      {{ .Content }}
+    </div>
+    <aside class="ar-side">
+      {{ with .Params.related }}
+      <h3>Related areas</h3>
+      <div class="ar-rel">
+        {{ range . }}{{ with $.Site.GetPage (printf "research/%s" .) }}
+        <a href="{{ .RelPermalink }}"><span class="rs-strip-ico"><img src="{{ .Params.image }}" alt=""></span>{{ .Title }}</a>
+        {{ end }}{{ end }}
+      </div>
+      {{ end }}
+    </aside>
+  </div>
+</section>
+
+{{ with .Params.papers }}
+<section class="ar-papers">
+  <div class="rs-wrap">
+    <p class="rs-eyebrow">Selected publications</p>
+    <h2 class="rs-h2">Key papers</h2>
+    <ol class="ar-paper-list">
+      {{ range . }}
+      <li>
+        <span class="ar-paper-ref">{{ replace (replace .ref ", <em>" "<em>") "</em>, " "</em>" | safeHTML }}</span>
+        {{ with .doi }}<a class="ar-doi" href="https://doi.org/{{ . }}" target="_blank" rel="noopener">DOI ↗</a>{{ end }}
+      </li>
+      {{ end }}
+    </ol>
+    <p class="hm-cta"><a class="hm-btn" href="/publications/?area={{ $slug }}">All {{ $npubs }} papers in {{ $.Params.short | default $.Title }} →</a></p>
+  </div>
+</section>
+{{ end }}
+
+{{ with $news }}
+<section class="hm-news ar-news">
+  <div class="rs-wrap">
+    <p class="rs-eyebrow">From the group</p>
+    <h2 class="rs-h2">Latest news in {{ $.Params.short | default $.Title }}</h2>
+    <div class="ar-news-grid">
+      {{ range first 3 . }}{{ partial "news-card.html" . }}{{ end }}
+    </div>
+    <p class="hm-cta"><a class="hm-btn hm-btn-ghost" href="/news/">All news →</a></p>
+  </div>
+</section>
+{{ end }}
+
+<nav class="ar-pager rs-wrap">
+  {{ if gt $idx 0 }}{{ with index $areas (sub $idx 1) }}<a class="prev" href="{{ .RelPermalink }}"><span>← Previous</span>{{ .Title }}</a>{{ end }}{{ else }}<span></span>{{ end }}
+  {{ if lt $idx (sub (len $areas) 1) }}{{ with index $areas (add $idx 1) }}<a class="next" href="{{ .RelPermalink }}"><span>Next →</span>{{ .Title }}</a>{{ end }}{{ end }}
+</nav>
+{{ end }}

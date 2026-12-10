@@ -1,0 +1,26 @@
+# Research funding, shown on the Research page and on the home page.
+# Fields: name, short (project acronym, optional), project (optional), by, start, end (years; leave empty if unknown),
+#         note (optional), logo (optional, path under static/), url (optional)
+- name: "ERC Starting Grant"
+  short: "CHOPIN"
+  project: "CHOPIN – Atomistic approaches for plasmonic photo induced phenomena"
+  by: "European Research Council"
+  start: 2026
+  end: 2031
+  note: "Grant agreement No. 101219149"
+  logo: "/img/site/research/erc-eu.png"
+- name: "PRIN 2022 PNRR"
+  short: "POSEIDON"
+  project: "POSEIDON – Hydrophobic eutectic solvents in water remediation"
+  by: "Italian Ministry of University and Research (MUR)"
+  start: 2023
+  end: 2026
+  note: "P2022J9C3R"
+  logo: "/img/site/research/prin-pnrr.png"
+- name: "Tor Vergata Research Project"
+  short: "INNOVATIONS"
+  project: "INNOVATIONS – AI driven design of novel plasmonic materials for sustainable catalysis"
+  by: "University of Rome Tor Vergata"
+  start: 2025
+  end: 2027
+  logo: "/img/site/research/torvergata.png"

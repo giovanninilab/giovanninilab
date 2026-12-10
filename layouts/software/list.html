@@ -1,0 +1,41 @@
+{{ define "main" }}
+{{ partial "page-banner.html" . }}
+
+<section class="sw-list">
+  <div class="rs-wrap">
+    {{ range site.Data.software.developed }}
+    {{ $sw := . }}
+    <article class="sw-item" id="{{ urlize (lower .name) }}">
+      <div class="sw-head">
+        <span class="sw-logo">{{ with .logo }}<img src="{{ . }}" alt="{{ $sw.name }} logo">{{ else }}<span>{{ $sw.name }}</span>{{ end }}</span>
+        <div>
+          <p class="sw-role">{{ .role }}</p>
+          <h2>{{ .name }}{{ with .license }} <span class="sw-license">{{ . }}</span>{{ end }}</h2>
+          <p class="sw-text">{{ .text }}</p>
+          {{ with .pubs }}
+          <div class="sw-cite"><span>Cite:</span>
+            <ul>{{ range $n := . }}{{ range where site.Data.publications "num" $n }}<li><a href="/publications/#pub-{{ .num }}">{{ .title }}</a>, <em>{{ .journal }}</em></li>{{ end }}{{ end }}</ul>
+          </div>
+          {{ end }}
+          <p class="pr-links">{{ range .links }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</p>
+        </div>
+      </div>
+    </article>
+    {{ end }}
+
+    <div class="sw-contrib" id="contributions">
+      <h2 class="sw-contrib-title">We contribute (or contributed) to</h2>
+      <div class="sw-contrib-grid">
+        {{ range site.Data.software.contributed }}
+        <article class="sw-card" id="{{ urlize (lower .name) }}">
+          <div class="sw-card-logos">{{ range .logos }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}</div>
+          <h3>{{ .name }}{{ with .until }} <span class="sw-until">until {{ . }}</span>{{ end }}</h3>
+          {{ with .text }}<p>{{ . }}</p>{{ end }}
+          <p class="pr-links">{{ range .links }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</p>
+        </article>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

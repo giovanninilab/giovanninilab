@@ -1,0 +1,23 @@
+{{ define "main" }}
+<section class="ar-head">
+  <div class="rs-wrap">
+    <p class="ar-crumb"><a href="{{ .Parent.RelPermalink }}">← {{ .Params.person }}</a></p>
+    <h1 class="ar-title">{{ .Title }}</h1>
+    <p class="en-tabs">{{ range .Parent.Pages.ByWeight }}<a href="{{ .RelPermalink }}"{{ if eq . $ }} class="on"{{ end }}>{{ .Title }}</a>{{ end }}</p>
+  </div>
+</section>
+<section class="tc-list">
+  <div class="rs-wrap">
+    {{ range .Params.years }}
+    <div class="tc-year">
+      <h2>{{ .year }}</h2>
+      <div class="tc-courses">
+        {{ range .courses }}
+        <div class="tc-course"><strong>{{ .title }}</strong><span>{{ .details }}</span></div>
+        {{ end }}
+      </div>
+    </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

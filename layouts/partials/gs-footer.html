@@ -1,0 +1,25 @@
+{{ $c := site.GetPage "/contacts" }}
+<div class="ft">
+  <div class="rs-wrap ft-grid">
+    <div class="ft-col">
+      <p class="ft-brand"><img src="{{ site.Params.logo }}" alt=""> Giovannini Lab</p>
+      {{ with $c }}<p>{{ .Params.department }}<br>{{ .Params.university }}<br>{{ delimit .Params.address "<br>" | safeHTML }}</p>{{ end }}
+    </div>
+    <div class="ft-col">
+      <p class="ft-h">Contact</p>
+      {{ with $c }}
+      <p>{{ range .Params.emails }}<a href="mailto:{{ . }}">{{ . }}</a><br>{{ end }}
+      <a href="tel:{{ replace .Params.phone " " "" }}">{{ .Params.phone }}</a></p>
+      <p><a href="{{ .RelPermalink }}">All contacts and map →</a></p>
+      {{ end }}
+    </div>
+    <div class="ft-col">
+      <p class="ft-h">Explore</p>
+      <p class="ft-nav">{{ range site.Menus.main }}{{ if ne .URL "/" }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}{{ end }}</p>
+    </div>
+    <div class="ft-col ft-tov">
+      <a href="https://web.uniroma2.it" target="_blank" rel="noopener"><img src="/img/site/torvergata-white.png" alt="University of Rome Tor Vergata"></a>
+    </div>
+  </div>
+  <div class="rs-wrap ft-bottom">© {{ now.Year }} Giovannini Lab · Department of Physics, University of Rome Tor Vergata</div>
+</div>

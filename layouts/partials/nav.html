@@ -1,0 +1,34 @@
+{{ $current := . }}
+<header class="topbar">
+  <a class="brand" href="{{ "/" | relURL }}">
+    <img src="{{ site.Params.logo }}" alt="">
+    <span>{{ site.Title }}</span>
+  </a>
+  <button class="menu-toggle" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="mainnav">
+    <ul>
+    {{ range site.Menus.main }}
+      {{ $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }}
+      <li class="{{ if .HasChildren }}has-sub{{ end }}{{ if $active }} active{{ end }}">
+        <a href="{{ .URL }}">{{ .Name }}</a>
+        {{ if .HasChildren }}
+        <ul class="sub">
+          {{ range .Children }}
+          <li>
+            <a href="{{ .URL }}">{{ .Name }}</a>
+            {{ if .HasChildren }}
+            <ul class="sub2">
+              {{ range .Children }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
+            </ul>
+            {{ end }}
+          </li>
+          {{ end }}
+        </ul>
+        {{ end }}
+      </li>
+    {{ end }}
+    </ul>
+  </nav>
+</header>

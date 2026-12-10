@@ -1,0 +1,43 @@
+{{ define "main" }}
+{{ $news := site.Data.news }}
+{{ $cats := slice "Papers" "Talks & events" "Awards & honours" "Group" }}
+{{ $years := slice }}
+{{ range $news }}{{ if not (in $years .year) }}{{ $years = $years | append .year }}{{ end }}{{ end }}
+
+{{ partial "page-banner.html" . }}
+
+<div class="nw-bar">
+  <div class="rs-wrap nw-bar-in">
+    <div class="nw-chips" role="group" aria-label="Filter by category">
+      <button class="on" data-cat="">All</button>
+      {{ range $cats }}<button data-cat="{{ . }}">{{ . }}</button>{{ end }}
+    </div>
+    <input class="nw-search" type="search" placeholder="Search news…" aria-label="Search news">
+  </div>
+</div>
+
+<section class="nw-list">
+  <div class="rs-wrap">
+    {{ range $i, $y := $years }}
+    <details class="nw-year"{{ if eq $i 0 }} open{{ end }} data-year="{{ $y }}">
+      {{ $count := 0 }}{{ range $news }}{{ if eq .year $y }}{{ $count = add $count 1 }}{{ end }}{{ end }}
+      <summary><span class="nw-y">{{ $y }}</span><span class="nw-c">{{ $count }} news</span></summary>
+      <div class="nw-grid">
+        {{ range $news }}{{ if eq .year $y }}
+        <article class="nw-item" id="{{ .id }}" data-cat="{{ .category }}">
+          {{ with .image }}<div class="nw-img"><img src="{{ . }}" alt="" loading="lazy"></div>{{ end }}
+          <div class="nw-body">
+            <p class="nc-meta"><span class="nc-year">{{ .year }}</span><span class="nc-cat">{{ .category }}</span></p>
+            <h2>{{ .title }}</h2>
+            <div class="nw-text">{{ with .body }}{{ . | safeHTML }}{{ else }}<p>{{ .summary }}</p>{{ end }}</div>
+            {{ with .link }}<a class="nw-link" href="{{ . }}" target="_blank" rel="noopener">Open link ↗</a>{{ end }}
+          </div>
+        </article>
+        {{ end }}{{ end }}
+      </div>
+    </details>
+    {{ end }}
+    <p class="nw-empty" hidden>No news match your search.</p>
+  </div>
+</section>
+{{ end }}

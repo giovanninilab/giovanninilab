@@ -1,0 +1,107 @@
+{{ define "main" }}
+{{ $areas := .Pages.ByWeight }}
+
+<section class="pg-banner pg-banner-fund" style="background-image:url(/img/site/banner.jpg)">
+  <h1>{{ .Title }}</h1>
+  <div class="rs-wrap">
+    <p class="rs-fund-h">Funded by</p>
+    <div class="rs-fund">
+      {{ range site.Data.funding }}
+      <div class="rs-fund-card">
+        {{ with .logo }}<span class="rs-fund-logo"><img src="{{ . }}" alt=""></span>{{ end }}
+        <span class="rs-fund-txt">
+          <strong>{{ .name }}{{ with .short }} {{ . }}{{ end }}</strong>
+          <span>{{ .by }}</span>
+          {{ if or .start .end }}<em>{{ .start }}{{ with .end }}–{{ . }}{{ end }}</em>{{ else if not .short }}{{ with .project }}<em>{{ . }}</em>{{ end }}{{ end }}
+        </span>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>
+
+{{/* sticky strip with the eight areas (scroll-spy in site.js) */}}
+<nav class="rs-strip" aria-label="Research areas">
+  <div class="rs-strip-in">
+    {{ range $areas }}
+    <a href="#{{ .File.ContentBaseName }}" data-spy="{{ .File.ContentBaseName }}">
+      <span class="rs-strip-ico"><img src="{{ .Params.image }}" alt=""></span>
+      <span>{{ .Params.short | default .Title }}</span>
+    </a>
+    {{ end }}
+  </div>
+</nav>
+
+
+
+<section class="rs-areas">
+  <div class="rs-wrap">
+  {{ range $i, $p := $areas }}
+    <article class="rs-area{{ if not (modBool $i 2) }} rs-flip{{ end }}" id="{{ $p.File.ContentBaseName }}">
+      <div class="rs-fig">
+        <a href="{{ $p.RelPermalink }}"><img src="{{ $p.Params.image }}" alt="{{ $p.Params.caption }}" loading="lazy"></a>
+      </div>
+      <div class="rs-body">
+        <h2><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h2>
+        <p class="rs-lead">{{ $p.Params.summary }}</p>
+        {{ $top := slice }}{{ range $p.Params.papers }}{{ if .top }}{{ $top = $top | append . }}{{ end }}{{ end }}
+        {{ with $top }}
+        <div class="rs-latest rs-top">
+          <p class="rs-latest-h">Selected papers</p>
+          {{ range . }}{{ $m := index (findRESubmatch `<em>(.*?)</em>,?\s*(.*)$` .ref 1) 0 }}<a href="https://doi.org/{{ .doi }}" target="_blank" rel="noopener" title="{{ index $m 1 | plainify }}">{{ index $m 2 | strings.TrimSuffix "." }} ↗</a>{{ end }}
+        </div>
+        {{ end }}
+        <p class="rs-actions">
+          <a class="hm-btn" href="{{ $p.RelPermalink }}">Explore {{ $p.Params.short | default $p.Title }} →</a>
+        </p>
+        {{ with $p.Params.related }}
+        <p class="rs-related">Related:
+          {{ range . }}{{ with $.GetPage (printf "research/%s" .) }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
+        </p>
+        {{ end }}
+      </div>
+    </article>
+  {{ end }}
+  </div>
+</section>
+
+<section class="rs-software" id="software">
+  <div class="rs-wrap">
+    <p class="rs-eyebrow">Open source</p>
+    <h2 class="rs-h2">Software</h2>
+    <p class="rs-sub">Every method we publish ends up in code that others can use. <a href="/software/">See the Software page →</a></p>
+    <div class="rs-sw-grid">
+      {{ range site.Data.software.developed }}
+      <a class="rs-sw" href="/software/#{{ urlize (lower .name) }}">
+        {{ with .logo }}<span class="rs-sw-logo"><img src="{{ . }}" alt="" loading="lazy"></span>{{ end }}
+        <h3>{{ .name }}</h3>
+        <p class="rs-sw-role">{{ .role }}</p>
+        <span class="rs-sw-go">More →</span>
+      </a>
+      {{ end }}
+      <a class="rs-sw" href="/software/#contributions">
+        <span class="rs-sw-logos">{{ range site.Data.software.contributed }}{{ range first 1 .logos }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}{{ end }}</span>
+        <h3>And more</h3>
+        <p class="rs-sw-role">Contributors</p>
+        <span class="rs-sw-go">More →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="rs-collab">
+  <div class="rs-wrap rs-collab-grid">
+    <div>
+      <p class="rs-eyebrow">Network</p>
+      <h2 class="rs-h2">Main collaborations</h2>
+      <ul class="rs-collab-list">
+        {{ range .Params.collaborations }}{{ if not .hideInList }}<li><strong>{{ .name }}</strong> <span>{{ .inst }}, {{ .place }}{{ if eq .name "Massimo Olivucci" }} and University of Siena, IT{{ end }}</span></li>{{ end }}{{ end }}
+      </ul>
+    </div>
+    <div class="rs-map" id="collab-map" data-points="{{ jsonify .Params.collaborations }}" aria-label="World map of collaborating institutions"></div>
+  </div>
+</section>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+
+{{ end }}

@@ -1,0 +1,14 @@
+{{/* Funding cards from data/funding.yaml. */}}
+<div class="fd-grid">
+  {{ range site.Data.funding }}
+  <div class="fd-card">
+    <span class="fd-logo">{{ with .logo }}<img src="{{ . }}" alt="" loading="lazy">{{ else }}<span class="fd-logo-txt">{{ .by }}</span>{{ end }}</span>
+    <span class="fd-body">
+      {{ if or .start .end }}<span class="fd-dates">{{ .start }}{{ if .end }} – {{ .end }}{{ end }}</span>{{ end }}
+      <strong>{{ .name }}</strong>
+      {{ with .project }}<span class="fd-proj">{{ . }}</span>{{ end }}
+      <span class="fd-by">{{ .by }}{{ with .note }} · {{ . }}{{ end }}</span>
+    </span>
+  </div>
+  {{ end }}
+</div>

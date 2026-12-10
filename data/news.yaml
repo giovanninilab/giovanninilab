@@ -1,0 +1,1028 @@
+# News items, newest first. Add a new item at the TOP of the list.
+# Fields: id (anchor, any unique text), year, category (Papers | Talks & events | Awards & honours | Group | Other),
+#         title, summary (one or two sentences, shown on cards), body (HTML, optional),
+#         image (path under static/, optional), link (external URL, optional), featured (true/false, optional)
+- id: sapienza-seminar-2026
+  year: 2026
+  category: Talks & events
+  title: Seminar @ La Sapienza
+  summary: On 18th November, I was at the University of Rome La Sapienza to deliver a seminar on the theoretical
+    modeling of plasmonic interfaces.
+  body: <p>On 18th November, I was at the University of Rome La Sapienza to deliver a seminar on the theoretical
+    modeling of plasmonic interfaces.</p>
+  image: /img/site/news/sapienza2026.jpg
+- id: di-braccio-award-2026
+  year: 2026
+  category: Awards & honours
+  title: Alfredo Di Braccio Award 2026
+  summary: I am excited to share that I received the Alfredo Di Braccio Award 2026 from the Accademia Nazionale
+    dei Lincei.
+  body: <p>I am excited to share that I received the Alfredo Di Braccio Award 2026 from the Accademia Nazionale
+    dei Lincei.</p>
+  image: /img/site/news/dibraccio2026.jpg
+- id: welcome-lina
+  year: 2026
+  category: Group
+  title: Welcome Lina!
+  summary: On November 1st, Lina Uribe joined the group as a PostDoc!
+  body: <p>On November 1st, Lina Uribe joined the group as a PostDoc!</p>
+  image: /img/site/people/lina-uribe.jpg
+- id: h.pb29ba7tkr21_l
+  year: 2026
+  category: Papers
+  title: Paper @ Nano Letters
+  summary: Our paper on the Theoretical Foundations of Golden Plasmonics is out open access @Nano Lett
+  body: <p>Our paper on the Theoretical Foundations of Golden Plasmonics is out open access @Nano Lett</p>
+  image: /img/ff7d46418ac6.png
+  link: https://doi.org/10.1021/acs.nanolett.6c03775
+- id: h.skzshz5r9bv5_l
+  year: 2026
+  category: Talks & events
+  title: Invited Talk @ RamanFest2026
+  summary: On 4th-5th November, I was in Paris to deliver an invited talk @RamanFest conference.
+  body: <p>On 4th-5th November, I was in Paris to deliver an invited talk @RamanFest conference.</p>
+  image: /img/site/news/ramanfest2026.jpg
+- id: h.1v866x1fhybo_l
+  year: 2026
+  category: Group
+  title: Welcome Nicola!
+  summary: On November 1st, Nicola Coccia joined the group as a Phd Student!
+  body: <p>On November 1st, Nicola Coccia joined the group as a Phd Student!</p>
+  image: /img/d6f5a6fbd2cb.jpg
+- id: h.kfjtsavuh0f2_l
+  year: 2026
+  category: Group
+  title: Welcome Lorenzo!
+  summary: On November 1st, Lorenzo Antonelli joined the group as a Phd Student!
+  body: <p>On November 1st, Lorenzo Antonelli joined the group as a Phd Student!</p>
+  image: /img/4255eecfc660.jpg
+- id: h.fz9hxyacvtr_l
+  year: 2026
+  category: Papers
+  title: Paper @ Nano Letters
+  summary: Our paper on the role of atomistic tip morphology in tip-enhanced electronic energy transfer is out open
+    access @Nano Lett
+  body: <p>Our paper on the role of atomistic tip morphology in tip-enhanced electronic energy transfer is out open
+    access @Nano Lett</p>
+  image: /img/5812e7af7569.png
+  link: https://doi.org/10.1021/acs.nanolett.6c03248
+- id: h.x561y75vpvap_l
+  year: 2026
+  category: Awards & honours
+  title: ACS Editor's Choice
+  summary: Our paper just published @ACS Nanosci. Au has been highlighted as ACS Editor's Choice!
+  body: <p>Our paper just published @ACS Nanosci. Au has been highlighted as ACS Editor's Choice!</p>
+  image: /img/a6c1af4fc864.png
+  link: https://doi.org/10.1021/acsnanoscienceau.6c00117
+- id: h.8h3nl0b25yoz_l
+  year: 2026
+  category: Papers
+  title: Paper @ ACS Nanosci. Au
+  summary: Our paper on a novel atomistic model for nanoplasmonics based on bulk permittivity is out open access
+    @ACS Nanosci. Au
+  body: <p>Our paper on a novel atomistic model for nanoplasmonics based on bulk permittivity is out open access
+    @ACS Nanosci. Au</p>
+  image: /img/a6c1af4fc864.png
+  link: https://doi.org/10.1021/acsnanoscienceau.6c00117
+- id: h.4naonzls9ujf_l
+  year: 2026
+  category: Papers
+  title: Paper @ JACS
+  summary: Our paper on the electrodynamical nature of chiral nanoplasmonics from the quantum regime to the mesoscale
+    is out open access @ JACS
+  body: <p>Our paper on the electrodynamical nature of chiral nanoplasmonics from the quantum regime to the mesoscale
+    is out open access @ JACS</p>
+  image: /img/2fdf5747e0fa.png
+  link: https://doi.org/10.1021/jacs.6c07763
+- id: h.e4bx7e6o2oj1_l
+  year: 2026
+  category: Papers
+  title: Paper @ JPCB
+  summary: Our paper on the molecular driving forces of pollutant extraction by hydrophobic eutectic solvents is
+    out open access @ JPC
+  body: <p>Our paper on the molecular driving forces of pollutant extraction by hydrophobic eutectic solvents is
+    out open access @ JPC</p>
+  image: /img/d17ba3b3455a.png
+  link: https://doi.org/10.1021/acs.jpcb.6c04088
+- id: h.466bepbwpr1i_l
+  year: 2026
+  category: Papers
+  title: Paper @ Small Structures
+  summary: Our paper on the role of atomistic features in nano and picocavities is out @Small Structures
+  body: <p>Our paper on the role of atomistic features in nano and picocavities is out @Small Structures</p>
+  image: /img/7ee9b2c3c504.png
+  link: https://doi.org/10.1002/sstr.70604
+- id: h.8sp8h1wbkokz_l
+  year: 2026
+  category: Talks & events
+  title: Invited Talk @ RamanFest2026
+  summary: I am glad to announce that I will attend RamanFest2026 as an invited speaker. See you in November in
+    Paris!
+  body: <p>I am glad to announce that I will attend RamanFest2026 as an invited speaker. <br/>See you in November
+    in Paris!</p>
+  image: /img/site/news/ramanfest2026-announce.jpg
+- id: h.9n9zoalkxnkh_l
+  year: 2026
+  category: Talks & events
+  title: Invited Talk @ OePG-CMD EPS
+  summary: On 23th-25th September, I was in Graz to deliver an invited talk @OePG-CMD Joint meeting
+  body: <p>On 23th-25th September, I was in Graz to deliver an invited talk @OePG-CMD Joint meeting</p>
+  image: /img/e64964fe4f36.png
+- id: h.ah1oeokizzxf_l
+  year: 2026
+  category: Talks & events
+  title: ERCinItaly@Chamber of Deputies
+  summary: On 15th Sept., I attended the ERCinItaly event at the Chamber of Deputies to discuss science, research,
+    and policy.
+  body: <p>On 15th Sept., I attended the ERCinItaly event at the Chamber of Deputies to discuss science, research,
+    and policy.</p>
+  image: /img/a2056dada687.png
+- id: h.5d3kq221c1tx_l
+  year: 2026
+  category: Talks & events
+  title: Invited Talk @ ICORS2026
+  summary: On 24th-26th June, I was in Istanbul to deliver an invited talk @ICORS 2026 (International Conference
+    on Raman Spectroscopy)
+  body: <p>On 24th-26th June, I was in Istanbul to deliver an invited talk @ICORS 2026 <br/>(International Conference
+    on Raman Spectroscopy)</p>
+  image: /img/b57656294aa2.jpg
+- id: h.erga3r839e9o_l
+  year: 2026
+  category: Papers
+  title: Paper @ Chem. Commun.
+  summary: Our perspective on strong light–matter interactions in polaritonic systems is out @Chem. Commun.
+  body: <p>Our perspective on strong light–matter interactions in polaritonic systems is out @Chem. Commun.</p>
+  image: /img/1d87e6c545a5.png
+  link: https://doi.org/10.1039/d6cc02672a
+- id: h.jef8qnrz20rh_l
+  year: 2026
+  category: Talks & events
+  title: Talk @ ECC10
+  summary: On 14th-17th July, I was in Antwerp to deliver a talk @EuChemS Chemical Congress.
+  body: <p>On 14th-17th July, I was in Antwerp to deliver a talk @EuChemS Chemical Congress.</p>
+  image: /img/d6bbb18f6562.png
+- id: h.rb2ws022dru9_l
+  year: 2026
+  category: Group
+  title: Welcome Alberto!
+  summary: On July 15th, Alberto Barlini joined the group! He will work on multilevel models for molecular plasmonics!
+  body: <p>On July 15th, Alberto Barlini joined the group! He will work on multilevel models for molecular plasmonics!</p>
+  image: /img/00b0d2519ae6.jpg
+- id: h.97221ok8u0ky_l
+  year: 2026
+  category: Group
+  title: Steering committee of PLASMONICA
+  summary: I have been elected as a member of the steering committee of PLASMONICA for the next two years!
+  body: <p>I have been elected as a member of the steering committee of PLASMONICA for the next two years!</p>
+  image: /img/bf296d791feb.png
+- id: h.qwzmt07ocms8_l
+  year: 2026
+  category: Awards & honours
+  title: Finalist EYCA 2026
+  summary: I am deeply honored to be selected as a finalist of the EYCA 2026!
+  body: <p>I am deeply honored to be selected as a finalist of the EYCA 2026!</p>
+  image: /img/4f847b8d6805.png
+- id: h.by4c5opucsph_l
+  year: 2026
+  category: Talks & events
+  title: Invited Talk @NanoSeries
+  summary: On 15th-16th June, I was in Torino to deliver an invited talk @NanoSeries conference.
+  body: <p>On 15th-16th June, I was in Torino to deliver an invited talk @NanoSeries conference.</p>
+  image: /img/0b2dfc78e4e7.jpg
+- id: h.geklntbsfjgs_l
+  year: 2026
+  category: Papers
+  title: Paper @ Nanoscale Adv
+  summary: Our paper on PtRuNi catalysts for hydrogen oxidation is out @Nanoscale Adv.
+  body: <p>Our paper on PtRuNi catalysts for hydrogen oxidation is out @Nanoscale Adv.</p>
+  image: /img/85118d51918d.png
+- id: h.aqdrw9tnqxj6_l
+  year: 2026
+  category: Group
+  title: Chiara is a PhD!
+  summary: 'On the 8th of June, Chiara defended his Thesis entitled: " Modeling Excited State Phenomena in Solution
+    with QM/MM Approaches: From Theory to Applications "'
+  body: '<p>On the 8th of June, Chiara defended his Thesis entitled: "<em>Modeling Excited State Phenomena in Solution
+    with QM/MM Approaches: From Theory to Applications</em>"</p>'
+  image: /img/13119ae8abd4.jpg
+- id: h.ad9gyn2k49uy_l
+  year: 2026
+  category: Talks & events
+  title: Invited Talk @AES2026
+  summary: On 3rd-4th June, I was in Catania to deliver an invited talk @AES2026 conference.
+  body: <p>On 3rd-4th June, I was in Catania to deliver an invited talk @AES2026 conference.</p>
+  image: /img/f09fa6c1479b.png
+- id: h.7pmtzh9icx1t_l
+  year: 2026
+  category: Group
+  title: I am Associate Professor!
+  summary: On the 14th of May, I became Associate Professor at the Dept. of Physics of the University of Rome Tor
+    Vergata!
+  body: <p>On the 14th of May, I became Associate Professor at the Dept. of Physics of the University of Rome Tor
+    Vergata!</p>
+  image: /img/fc6a3bc49e01.png
+- id: h.bin3amwno42_l
+  year: 2026
+  category: Papers
+  title: Informative paper @C&I
+  summary: As a result of the "Eolo Scrocco Award" I was invited to write a perspective on multiscale models in
+    the Società Chimica Italiana informative journal
+  body: <p>As a result of the "Eolo Scrocco Award" I was invited to write a perspective on multiscale models in
+    the Società Chimica Italiana informative journal</p>
+  image: /img/56412f987d52.png
+- id: h.dmxarq76ztdb_l
+  year: 2026
+  category: Papers
+  title: New paper @ arXiv
+  summary: Our perspective on strong light-matter interactions in hybrid polaritonic systems is out @arXiv
+  body: <p>Our perspective on strong light-matter interactions in hybrid polaritonic systems is out @arXiv <br/></p>
+  image: /img/c679c0c46843.png
+  link: https://arxiv.org/abs/2605.01583
+- id: h.dqb8do1vx5bn_l
+  year: 2026
+  category: Papers
+  title: New paper @ arXiv
+  summary: Our paper on the calculations of conical intersections using Convex Density Functional Theory (CVX-DFT)
+    is out @arXiv
+  body: <p>Our paper on the calculations of conical intersections using Convex Density Functional Theory (CVX-DFT)
+    is out @arXiv</p>
+  image: /img/da1ab41dc8a6.png
+  link: https://arxiv.org/abs/2604.20476
+- id: h.cdw5xxkaccwz_l
+  year: 2026
+  category: Talks & events
+  title: Invited Talk @COAST26
+  summary: On 27-28th April, I was in Wien to deliver an invited talk @COAST26 conference.
+  body: <p>On 27-28th April, I was in Wien to deliver an invited talk @COAST26 conference.</p>
+  image: /img/703a88c61851.png
+- id: h.g5gagntsvfe2_l
+  year: 2026
+  category: Papers
+  title: New paper @ Adv. Mater. Interfaces
+  summary: Our paper on Layered Bimetal Nanoporous Platforms for SERS Sensing is out @Adv. Mater. Interfaces
+  body: <p>Our paper on Layered Bimetal Nanoporous Platforms for SERS Sensing is out @Adv. Mater. Interfaces <br/></p>
+  image: /img/887a412a82e9.jpg
+  link: https://doi.org/10.1002/admi.70543
+- id: h.1p3abvcro6fn_l
+  year: 2026
+  category: Papers
+  title: New paper @ JCTC
+  summary: Our paper on response theory within the multilevel density functional theory approach is out @JCTC
+  body: <p>Our paper on response theory within the multilevel density functional theory approach is out @JCTC <br/></p>
+  image: /img/64e00f0afa1c.png
+  link: https://doi.org/10.1021/acs.jctc.6c00255
+- id: h.qaiywmpkew1s_l
+  year: 2026
+  category: Papers
+  title: New paper @ arXiv
+  summary: Our paper on Hydrophobic Eutectic Solvents (HES) is out @arXiv. We combined classical MD simulations
+    with KS-FEDA to unveil the molecular origins of pollutants extraction
+  body: <p>Our paper on Hydrophobic Eutectic Solvents (HES) is out @arXiv. <br/>We combined classical MD simulations
+    with KS-FEDA to unveil the molecular origins of pollutants extraction</p>
+  image: /img/ae5917cd54e5.png
+  link: https://arxiv.org/abs/2604.22674
+- id: h.jeyduopcd6wy_l
+  year: 2026
+  category: Papers
+  title: New paper @ arXiv
+  summary: Our paper on chiral nanoplasmonics is out @arXiv. Our fully classical approach directly compares with
+    ab initio, suggesting that chirality might be electrodynamic in origin
+  body: <p>Our paper on chiral nanoplasmonics is out @arXiv. <br/>Our fully classical approach directly compares
+    with ab initio, suggesting that chirality might be electrodynamic in origin</p>
+  image: /img/563fe3937a51.png
+  link: https://arxiv.org/abs/2603.26649
+- id: h.ks8ahohklt7_l
+  year: 2026
+  category: Papers
+  title: New paper @ JCP
+  summary: Our paper on the molecular contributions to the thermal neutron cross sections of O2, N2, and air is
+    now out @ JCP.
+  body: <p>Our paper on the molecular contributions to the thermal neutron cross sections of O2, N2, and air is
+    now out @ JCP.<br/></p>
+  image: /img/ef177e3132d1.jpg
+  link: https://doi.org/10.1063/5.0324136
+- id: h.f31u0vfn4ha_l
+  year: 2026
+  category: Papers
+  title: New paper @ JCP
+  summary: eT 2.0 is finally out @ JCP. New features by us have been added to the program, and additional features
+    will follow. Stay tuned!
+  body: <p>eT 2.0 is finally out @ JCP. <br/>New features by us have been added to the program, and additional features
+    will follow. Stay tuned!<br/></p>
+  image: /img/site/software/et-logo.svg
+  link: https://doi.org/10.1063/5.0309334
+- id: h.4gnq1vufvuw4_l
+  year: 2026
+  category: Talks & events
+  title: Seminar @ PLASMONICA School
+  summary: On Friday, 27th March, I was in Florence to give a seminar @ PLASMONICA school. Fresh plasmonic students
+    full of ideas are growing!
+  body: <p>On Friday, 27th March, I was in Florence to give a seminar @ PLASMONICA school. <br/>Fresh plasmonic
+    students full of ideas are growing!</p>
+  image: /img/d65e5c4507c4.png
+- id: h.p47plhrr2lon_l
+  year: 2026
+  category: Papers
+  title: New paper @ Small Structures
+  summary: Our paper on the electric field morphology and enhancement in amorphous Carbon is out @Small Structures
+  body: <p>Our paper on the electric field morphology and enhancement in amorphous Carbon is out @Small Structures<br/></p>
+  image: /img/f946837c27c6.jpg
+  link: https://doi.org/10.1002/sstr.202500733
+- id: h.5i6wk7hj6sal_l
+  year: 2026
+  category: Awards & honours
+  title: Young Academy of Europe
+  summary: I am deeply honored to be elected fellow of the Young Academy of Europe!
+  body: <p>I am deeply honored to be elected fellow of the Young Academy of Europe!</p>
+  image: /img/f1e78905fbca.png
+- id: h.p8ospgbxi7er_l
+  year: 2026
+  category: Papers
+  title: New paper @ arXiv
+  summary: Our paper on response theory within the multilevel density functional theory approach is out @arXiv
+  body: <p>Our paper on response theory within the multilevel density functional theory approach is out @arXiv</p>
+  image: /img/64e00f0afa1c.png
+- id: h.ramwzne76zxm_l
+  year: 2026
+  category: Papers
+  title: Informative paper @C&I
+  summary: I have coordinated the IUPAC Young Observers for Italy for an informative paper on “The 2025 Top 10 Emerging
+    Technologies in Chemistry”, selected by IUPAC, published in the Società Chimica Italiana informative journal
+  body: <p>I have coordinated the IUPAC Young Observers for Italy for an informative paper on “The 2025 Top 10 Emerging
+    Technologies in Chemistry”, selected by IUPAC, published in the Società Chimica Italiana informative journal</p>
+  image: /img/52dd8431b0ca.png
+- id: h.t7i7knrzpz32_l
+  year: 2026
+  category: Talks & events
+  title: Invited talk @ COST COSY Webinar (WG1)
+  summary: I was invited to deliver a talk at the COST COSY webinar on embedding methods in quantum chemistry
+  body: <p>I was invited to deliver a talk at the COST COSY webinar on embedding methods in quantum chemistry</p>
+  image: /img/41e0fe6c61a9.jpg
+- id: h.vookmtpcq7ud_l
+  year: 2026
+  category: Papers
+  title: plasmonX v.1.0 is out @ GitHub
+  summary: The first official release of plasmonX is available on Github
+  body: <p>The first official release of plasmonX is available on Github<br/></p>
+  image: /img/5b83f944a716.png
+  link: https://github.com/plasmonX/plasmonX
+- id: h.hyj59zsr4knk_l
+  year: 2026
+  category: Papers
+  title: New paper @ CPC
+  summary: Our paper on plasmonX, an open-source for nanoplasmonics, is now published open access in Comput. Phys.
+    Commun.
+  body: <p>Our paper on plasmonX, an open-source for nanoplasmonics, is now published open access in Comput. Phys.
+    Commun. <br/></p>
+  image: /img/9d75e783deba.png
+  link: https://doi.org/10.1016/j.cpc.2026.110035
+- id: h.ferxlxcdkcw_l
+  year: 2026
+  category: Talks & events
+  title: Seminar @ CNR ISM
+  summary: I was invited to deliver a talk at the CNR-ISM in Rome on our approaches for nanoplasmonics and molecular
+    nanoplasmonics
+  body: <p>I was invited to deliver a talk at the CNR-ISM in Rome on our approaches for nanoplasmonics and molecular
+    nanoplasmonics</p>
+  image: /img/fdc330466bed.jpg
+- id: h.4sbl47tgwmsn_l
+  year: 2026
+  category: Papers
+  title: New paper @ JCP
+  summary: Our paper on the Vertical Excitation Model within polarizable QM/MM approaches is out @ JPC
+  body: <p>Our paper on the Vertical Excitation Model within polarizable QM/MM approaches is out @ JPC <br/></p>
+  image: /img/046c604165e8.png
+  link: https://doi.org/10.1063/5.0310192
+- id: h.p3haliz0wtmc_l
+  year: 2026
+  category: Papers
+  title: New paper @ Nat. Commun.
+  summary: Our paper on ultrafast interband transitions in nanoporous gold metamaterial is out @ Nat. Commun. Great
+    collaboration with Nico!
+  body: <p>Our paper on ultrafast interband transitions in nanoporous gold metamaterial is out @ Nat. Commun. Great
+    collaboration with Nico! <br/></p>
+  link: https://doi.org/10.1038/s41467-026-68506-0
+  image: /img/site/news/natcommun2026.jpg
+- id: h.5ofd8kgx8ybp_l
+  year: 2026
+  category: Papers
+  title: New paper @ JPCC
+  summary: Our paper on the hybrid QM/classical model for SEIRA is out @ JPCC
+  body: <p>Our paper on the hybrid QM/classical model for SEIRA is out @ JPCC <br/></p>
+  link: https://doi.org/10.1021/acs.jpcc.5c07549
+  image: /img/site/news/jpcc2026-seira.gif
+- id: h.4znrbsk580ft_l
+  year: 2026
+  category: Group
+  title: 2 ERC-funded PhD positions
+  summary: There are two ERC-funded PhD positions in my group in theoretical and computational condensed-matter
+    physics/chemistry
+  body: <p>There are two ERC-funded PhD positions in my group in theoretical and computational condensed-matter
+    physics/chemistry</p>
+  image: /img/eaf6372d2959.png
+- id: h.dkurpe4s80be_l
+  year: 2026
+  category: Talks & events
+  title: Invited Seminar@Plasmonica
+  summary: I am glad to announce that I will give an invited seminar at the Plasmonica school that will take place
+    in Florence in March
+  body: <p>I am glad to announce that I will give an invited seminar at the Plasmonica school that will take place
+    in Florence in March</p>
+  image: /img/5ea89f5212b5.png
+  link: https://www.plasmonica.it/
+- id: h.pbzmxwhhzcmf_l
+  year: 2026
+  category: Group
+  title: Scientific Committee PLASMONICA
+  summary: I am happy to announce that I have joined the scientific committee of Plasmonica workshop
+  body: <p>I am happy to announce that I have joined the scientific committee of Plasmonica workshop</p>
+  image: /img/7aa739d6d0c3.png
+  link: https://www.plasmonica.it/
+- id: h.mr1waxkd6ddv_l
+  year: 2026
+  category: Talks & events
+  title: Invitation @ ICORS 2026
+  summary: I am glad to announce that I will attend ICORS26 as an invited speaker. See you in August in Istanbul!
+  body: <p>I am glad to announce that I will attend ICORS26 as an invited speaker. <br/>See you in August in Istanbul!</p>
+  image: /img/407b7b25924f.png
+- id: h.1o0suf9z4ta4_l
+  year: 2026
+  category: Talks & events
+  title: Special Session @ META 2026
+  summary: 'Together with Chiara Deriu, Laura Fabris (PoliTo) and Chiara Cappelli (SNS) we are organizing a special
+    session " Surface-Enhanced Raman Scattering: Integrating Theoretical and Experimental Perspectives " @ META26
+    (Dublin)'
+  body: '<p>Together with Chiara Deriu, Laura Fabris (PoliTo) and Chiara Cappelli (SNS) we are organizing a special
+    session "<em>Surface-Enhanced Raman Scattering: Integrating Theoretical and Experimental Perspectives</em>"
+    @ META26 (Dublin)</p>'
+  image: /img/d2649e88feec.jpg
+- id: h.msz8idueduqv_l
+  year: 2025
+  category: Talks & events
+  title: ERC in Italy
+  summary: I have joined ERC in Italy, which is a non-profit association of ERC awardees in Italy [ link to my profile
+    ]
+  body: <p>I have joined ERC in Italy, which is a non-profit association of ERC awardees in Italy<br/>[<a href="https://ercinitaly.eu/member/tommaso-giovannini/"
+    rel="noopener" target="_blank"><u>link to my profile</u></a>]</p>
+  image: /img/a766fe4b58a3.jpg
+  link: https://ercinitaly.eu/member/tommaso-giovannini/
+- id: h.29qxuga9jl2i_l
+  year: 2025
+  category: Papers
+  title: New paper out @arXiv
+  summary: We have extended the Vertical Excitation Model to polarizable QM/MM @arXiv
+  body: <p>We have extended the Vertical Excitation Model to polarizable QM/MM @arXiv<br/></p>
+  image: /img/857277a8f5ed.png
+  link: https://arxiv.org/abs/2511.02429
+- id: h.jibisuea015a_l
+  year: 2025
+  category: Talks & events
+  title: Seminar @ Grottaferrata High School
+  summary: 'I have been invited to hold a seminar at the Scientific High School "Touschek" in Grottaferrata (Rome).
+    Title: " Between Physics and Chemistry: A History of Quantum (Mis)Understanding "'
+  body: '<p>I have been invited to hold a seminar at the Scientific High School "Touschek" in Grottaferrata (Rome).
+    <br/>Title: "<em>Between Physics and Chemistry: A History of Quantum (Mis)Understanding</em>"</p>'
+  image: /img/578fb249ac54.jpg
+- id: h.n8brli64t9xm_l
+  year: 2025
+  category: Papers
+  title: New paper out @Molecules
+  summary: We have performed a comprehensive computational investigation of Nile Red and Coumarine in aqueous solution.
+    Open Access @Molecules
+  body: <p>We have performed a comprehensive computational investigation of Nile Red and Coumarine in aqueous solution.<br/>Open
+    Access @Molecules</p>
+  image: /img/ccd355ce678e.png
+  link: https://doi.org/10.3390/molecules30244675
+- id: h.h6ppvu8wa12j_l
+  year: 2025
+  category: Papers
+  title: New paper out @arXiv
+  summary: Our paper on the hybrid QM/classical model for SEIRA is out @arXiv
+  body: <p>Our paper on the hybrid QM/classical model for SEIRA is out @arXiv<br/></p>
+  image: /img/4b55ea8c2de3.png
+  link: https://arxiv.org/abs/2511.02708
+- id: h.lyxjtqvxeaf2_l
+  year: 2025
+  category: Papers
+  title: New paper out @Nanomaterials
+  summary: Our paper on the energy contributions determining the adsorption of pyridine on Ag and Au NPs is out
+    @Nanomaterials
+  body: <p>Our paper on the energy contributions determining the adsorption of pyridine on Ag and Au NPs is out
+    @Nanomaterials<br/></p>
+  image: /img/f3e8102ec850.png
+  link: https://doi.org/10.3390/nano15221720
+- id: h.h0or3tvhhjlw_l
+  year: 2025
+  category: Papers
+  title: New paper out @JPCA
+  summary: We have performed a comprehensive computational investigation of tryptophan in aqueous solution. Open
+    Access @JPCA
+  body: <p>We have performed a comprehensive computational investigation of tryptophan in aqueous solution.<br/>Open
+    Access @JPCA</p>
+  image: /img/0900507cd4ea.jpg
+  link: https://doi.org/10.1021/acs.jpca.5c04511
+- id: h.9y1zzu434j1r_l
+  year: 2025
+  category: Papers
+  title: New paper out @arXiv
+  summary: Our paper on layered bimetal nanoporous platforms for SERS sensing is out @arXiv
+  body: <p>Our paper on layered bimetal nanoporous platforms for SERS sensing is out @arXiv<br/></p>
+  image: /img/e7d53934c6ac.png
+  link: https://arxiv.org/abs/2510.14706
+- id: h.tkq0xdbyyu29_l
+  year: 2025
+  category: Papers
+  title: New paper out @arXiv
+  summary: We have finally released plasmonX! An Open-Source Code for Nanoplasmonics @arXiv @GitHub
+  body: <p>We have finally released plasmonX! <br/>An Open-Source Code for Nanoplasmonics @arXiv <br/><a href="https://github.com/plasmonX/plasmonX"
+    rel="noopener" target="_blank"><u>@GitHub</u></a></p>
+  image: /img/980500fa83a8.png
+  link: https://github.com/plasmonX/plasmonX
+- id: h.gju79m8lrha1_l
+  year: 2025
+  category: Papers
+  title: New paper out @Chem. Sci.
+  summary: We predict by using state-of-the-art ab initio methods the optical properties of aromatic cyclocarbons,
+    a novel class of carbon allotropes Open Access @Chem. Sci.
+  body: <p>We predict by using state-of-the-art <em>ab initio </em>methods the optical properties of aromatic cyclocarbons,
+    a novel class of carbon allotropes <br/><br/>Open Access @Chem. Sci.</p>
+  image: /img/721a0f4bada4.png
+  link: https://doi.org/10.1039/D5SC05519A
+- id: h.gl8b5qcb081v_l
+  year: 2025
+  category: Papers
+  title: New paper out @ JPCA
+  summary: Our mixed theoretical-experimental paper on the Resonance Raman spectra of Isotope-Edited N-Methylacetamide
+    is out @JPCA Nice collaboration with Schlücker group!
+  body: |-
+    <p>Our mixed theoretical-experimental paper on the Resonance Raman spectra of Isotope-Edited N-Methylacetamide is out @JPCA</p>
+    <p>Nice collaboration with Schlücker group!</p>
+  link: https://doi.org/10.1021/acs.jpca.5c03637
+  image: /img/site/news/jpca2025-isotope.jpg
+- id: h.gdjjuvbwdrl6_l
+  year: 2025
+  category: Awards & honours
+  title: '"Eolo Scrocco" Award'
+  summary: During the EuCompChem 2025 conference in Naples (15-18 September 2025), I received the "Eolo Scrocco"
+    Award.
+  body: <p>During the EuCompChem 2025 conference in Naples (15-18 September 2025), I received the "Eolo Scrocco"
+    Award.</p>
+  image: /img/d89eb9d0b097.jpg
+- id: h.7565qr6023fl_l
+  year: 2025
+  category: Talks & events
+  title: EuCompChem 2025
+  summary: Last week (15-18 September 2025) I attended EuCompChem 2025 in Naples (Italy), where I also delivered
+    an invited talk
+  body: <p>Last week (15-18 September 2025)<br/>I attended EuCompChem 2025 in Naples (Italy), where I also delivered
+    an invited talk</p>
+  image: /img/6adb3bf9ba1f.png
+- id: h.gv97y2w0ecnc_l
+  year: 2025
+  category: Papers
+  title: Interview Nano Letters
+  summary: 'The members of the Nano Letters Early Career Board, including myself, were highlighted in the following
+    editorial:'
+  body: <p>The members of the Nano Letters Early Career Board, including myself, were highlighted in the following
+    editorial:</p>
+  link: https://doi.org/10.1021/acs.nanolett.5c04068
+  image: /img/site/news/nanolett-interview2025.png
+- id: h.tws1fwtyrz65_l
+  year: 2025
+  category: Papers
+  title: Interview Chem. Int.
+  summary: The IUPAC Young Observers for Italy, including myself, were highlighted Spotlight on IUPAC Italian Young
+    Observers
+  body: <p>The IUPAC Young Observers for Italy, including myself, were highlighted Spotlight on IUPAC Italian Young
+    Observers</p>
+  image: /img/fca98af714ac.jpg
+  link: https://doi.org/10.1515/ci-2025-0304
+- id: h.i30tc6aj01f5_l
+  year: 2025
+  category: Awards & honours
+  title: ERC Starting Grant 2025
+  summary: I am truly honored to share that I have been awarded an ERC Starting Grant (~€1.4 million over the next
+    5 years)! Truly grateful to the European Research Council (ERC) for the support!
+  body: |-
+    <p>I am truly honored to share that I have been awarded an ERC Starting Grant (~€1.4 million over the next 5 years)!</p>
+    <p>Truly grateful to the European Research Council (ERC) for the support!</p>
+  image: /img/d44175e91fb3.png
+- id: h.uko1c42e1lpa_l
+  year: 2025
+  category: Talks & events
+  title: Session @ META2025
+  summary: Together with Prof. Stefano Corni, we organized a special session at META 2025 on theoretical approaches
+    for nano and molecular plasmonics. Thanks to all the speakers!
+  body: <p>Together with Prof. Stefano Corni, we organized a special session at META 2025 on theoretical approaches
+    for nano and molecular plasmonics. <br/>Thanks to all the speakers!</p>
+  image: /img/623735a1ba25.png
+- id: h.10e96gozjerx_l
+  year: 2025
+  category: Talks & events
+  title: Conference META2025
+  summary: Last week (22-25 July 2025) I attended META 2025 in Torremolinos (Spain), where I also delivered an invited
+    talk
+  body: <p>Last week (22-25 July 2025) I attended META 2025 in Torremolinos (Spain), where I also delivered an invited
+    talk</p>
+  image: /img/d6d1bde94bde.jpg
+- id: h.dhmaxsjxggoc_l
+  year: 2025
+  category: Awards & honours
+  title: '"Eolo Scrocco" Award'
+  summary: I am honored to receive the "Eolo Scrocco" Award from the DCTC division of the Societa' Italiana di Chimica.
+    I will receive the award at the EuChemS CompChem 2025 in September!
+  body: <p>I am honored to receive the "Eolo Scrocco" Award from the DCTC division of the Societa' Italiana di Chimica.
+    I will receive the award at the EuChemS CompChem 2025 in September!</p>
+  image: /img/c6783f3b7971.png
+- id: h.6y6ey1ku1bf5_l
+  year: 2025
+  category: Talks & events
+  title: 'Conference #OQSiC'
+  summary: Last week (01 - 03 July 2025) I delivered a perspective talk at the first edition of the workshop "Open
+    Quantum Systems in Chemistry" in Trieste
+  body: <p>Last week (01 - 03 July 2025) I delivered a perspective talk at the first edition of the workshop "Open
+    Quantum Systems in Chemistry" in Trieste</p>
+  image: /img/d683c5f10b05.png
+- id: h.mrfhj7vl5fdm_l
+  year: 2025
+  category: Papers
+  title: New paper out @ Nano Letters
+  summary: Our paper on the electric field morphology of plasmonic picocavities is out @ Nano Letters!
+  body: <p>Our paper on the electric field morphology of plasmonic picocavities is out @ Nano Letters!</p>
+  link: https://pubs.acs.org/doi/10.1021/acs.nanolett.5c01999
+  image: /img/site/news/nanolett2025-picocavity.png
+- id: h.jpmvyie8o4wi_l
+  year: 2025
+  category: Papers
+  title: New paper out @ arXiv
+  summary: Our paper on ultrafast interband transitions in nanoporous gold metamaterial is out @arXiv
+  body: <p>Our paper on ultrafast interband transitions in nanoporous gold metamaterial is out @arXiv</p>
+  image: /img/58b4e62d3dc5.png
+  link: https://arxiv.org/abs/2506.08536
+- id: h.19t9mdjw3hnt_l
+  year: 2025
+  category: Talks & events
+  title: Conference WATOC2025
+  summary: Last week (22 - 24 June 2025) I attended the 13th Triennial Congress of the World Association of Theoretical
+    and Computational Chemists (WATOC)
+  body: <p>Last week (22 - 24 June 2025) I attended the 13th Triennial Congress of the World Association of Theoretical
+    and Computational Chemists (WATOC)</p>
+  image: /img/8cb621470bf7.jpg
+- id: h.34t04belspbh_l
+  year: 2025
+  category: Talks & events
+  title: 'Conference #NanoSeries2025'
+  summary: 'Last week (17 - 20 June 2025) I attended the #NanoSeries2025 conference in Valencia, where I delivered
+    an invited talk on our models for nanoplasmonics'
+  body: '<p>Last week (17 - 20 June 2025) I attended the #NanoSeries2025 conference in Valencia, where I delivered
+    an invited talk on our models for nanoplasmonics</p>'
+  image: /img/0efdf36772ed.png
+- id: h.vo9b6826cf9y_l
+  year: 2025
+  category: Papers
+  title: New paper out @ PRB
+  summary: Our paper on the unified Lagrangian and Hamiltonian formulation for all classical polarizable models
+    is out @ PRB
+  body: <p>Our paper on the unified Lagrangian and Hamiltonian formulation for all classical polarizable models
+    is out @ PRB</p>
+  image: /img/68f54269989e.png
+  link: https://doi.org/10.1103/nxs1-rhqx
+- id: h.rbd8pgykfgps_l
+  year: 2025
+  category: Talks & events
+  title: Conference Gold 2025
+  summary: Last week (11 - 14 May 2025) I attended the Gold2025 conference in San Sebastian. I delivered a talk
+    on our atomistic models for plasmonics and molecular plasmonics
+  body: <p>Last week (11 - 14 May 2025) I attended the Gold2025 conference in San Sebastian. I delivered a talk
+    on our atomistic models for plasmonics and molecular plasmonics</p>
+  image: /img/ef21196ccec8.png
+- id: h.ypcdx27f844g_l
+  year: 2025
+  category: Papers
+  title: New paper out @ PCCP
+  summary: Our paper on the DFTB/FQ approach to model infrared and vibrational circular dichroism spectra of complex
+    systems is out @ PCCP
+  body: <p>Our paper on the DFTB/FQ approach to model infrared and vibrational circular dichroism spectra of complex
+    systems is out @ PCCP</p>
+  image: /img/2d4d8139db5d.gif
+  link: https://doi.org/10.1039/D5CP00228A
+- id: h.9y35tlg2xq7a_l
+  year: 2025
+  category: Awards & honours
+  title: ECB @ Nano Letters
+  summary: I am deeply honored to have been selected as a member of the Early Career Board of Nano Letters (ACS
+    Publications)!
+  body: <p>I am deeply honored to have been selected as a member of the Early Career Board of <em>Nano Letters</em>
+    (ACS Publications)!</p>
+  image: /img/59269a3942c5.png
+- id: h.3t06g129sbc4_l
+  year: 2025
+  category: Talks & events
+  title: Special Session @ META 2025
+  summary: The special session " Advanced Theoretical Methods for Nanoplasmonics and Molecular Plasmonics " I am
+    organizing together with Stefano Corni will feature 16 invited talks and 3 contributed orals!
+  body: <p>The special session "<em>Advanced Theoretical Methods for Nanoplasmonics and Molecular Plasmonics</em>"
+    I am organizing together with Stefano Corni will feature 16 invited talks and 3 contributed orals!</p>
+  image: /img/205b40edd1bb.jpg
+- id: h.yta752wrazwv_l
+  year: 2025
+  category: Group
+  title: Welcome Vasil!
+  summary: Vasil Saroka has joined my group at the University of Rome Tor Vergata as a postdoctoral researcher working
+    on the PRIN 2022 PNRR project!
+  body: <p>Vasil Saroka has joined my group at the University of Rome Tor Vergata as a postdoctoral researcher working
+    on the PRIN 2022 PNRR project!</p>
+  image: /img/404244f0e591.jpg
+- id: h.qoqheere48nm_l
+  year: 2025
+  category: Group
+  title: Luca is a PhD!
+  summary: 'On the 25th of March, Luca defended his Thesis entitled: " Atomistic Models for Plasmonics: From Metal
+    Nanostructures to Molecular Plasmonics "'
+  body: '<p>On the 25th of March, Luca defended his Thesis entitled: "<em>Atomistic Models for Plasmonics: From
+    Metal Nanostructures to Molecular Plasmonics</em>"</p>'
+  image: /img/1379f179dcc0.jpg
+- id: h.1cqzb7402z8u_l
+  year: 2025
+  category: Group
+  title: Pablo is a PhD!
+  summary: 'On the 21st of March, Pablo defended his Thesis entitled: " Modeling Atomistic Nanoplasmonics: Classical
+    and Hybrid Quantum Mechanical/Classical Schemes"'
+  body: '<p>On the 21st of March, Pablo defended his Thesis entitled: "<em>Modeling Atomistic Nanoplasmonics: Classical
+    and Hybrid Quantum Mechanical/Classical Schemes"</em></p>'
+  image: /img/a05daa80a8fc.jpg
+- id: h.x17cgemalyka_l
+  year: 2025
+  category: Papers
+  title: New paper out @ JPCL
+  summary: Our perspective on Raman spectroscopy, from solutions to Surface-Enhanced Raman scattering, is out @
+    JPCL
+  body: <p>Our perspective on Raman spectroscopy, from solutions to Surface-Enhanced Raman scattering, is out @
+    JPCL</p>
+  image: /img/b34fcb6665e6.png
+  link: https://doi.org/10.1021/acs.jpclett.4c03591
+- id: h.8qu978rcdb23_l
+  year: 2025
+  category: Group
+  title: Project Funded!
+  summary: Our project has been funded by the University of Rome Tor Vergata. This small project (~14k€) will foster
+    initial research in a novel research topic/area (novel materials for photocatalysis), stimulating external collaborations
+    and funding opportunities.
+  body: <p>Our project has been funded by the University of Rome Tor Vergata. This small project (~14k€) will foster
+    initial research in a novel research topic/area (novel materials for photocatalysis), stimulating external collaborations
+    and funding opportunities.</p>
+  image: /img/f4c28b98bd7a.png
+- id: h.acusx7o0hhb9_l
+  year: 2025
+  category: Talks & events
+  title: 'Invited Talk #NanoSeries2025'
+  summary: 'I am glad to announce that I will attend #Nanoseries2025 as an invited speaker. See you in June in Valencia!'
+  body: '<p>I am glad to announce that I will attend #Nanoseries2025 as an invited speaker. See you in June in Valencia!</p>'
+  image: /img/d0bbc67e363a.jpg
+- id: h.qyxgri2txk8l_l
+  year: 2025
+  category: Papers
+  title: Informative paper out @C&I
+  summary: I have coordinated the IUPAC Young Observers for Italy for an informative paper on “ The 2024 Top 10
+    Emerging Technologies in Chemistry”, selected by IUPAC, published in the Societa' Chimica Italiana informative
+    journal
+  body: <p>I have coordinated the IUPAC Young Observers for Italy for an informative paper on “<em>The 2024 Top
+    10 Emerging Technologies in Chemistry”</em>, selected by IUPAC, published in the Societa' Chimica Italiana informative
+    journal</p>
+  link: https://www.soc.chim.it/sites/default/files/chimind/pdf/2025_1_15_ca.pdf
+  image: /img/site/news/ci2025-iupac.png
+- id: h.gjsatjqoloe_l
+  year: 2025
+  category: Papers
+  title: New paper out @ JCP
+  summary: Our paper on a novel multiscale approach coupling the boundary element method and the fully atomistic
+    method for nanoplasmonics is out @JCP
+  body: <p>Our paper on a novel multiscale approach coupling the boundary element method and the fully atomistic
+    method for nanoplasmonics is out @JCP</p>
+  image: /img/2efae8142111.png
+  link: https://doi.org/10.1063/5.0245629
+- id: h.6hcbgb8uqlgb_l
+  year: 2025
+  category: Group
+  title: Third Mission Committee
+  summary: I have been named social media manager and member of the Third Mission Committee of the Dept. of Physics
+    of the University of Rome Tor Vergata
+  body: <p>I have been named social media manager and member of the Third Mission Committee of the Dept. of Physics
+    of the University of Rome Tor Vergata</p>
+  image: /img/cb73f9875ffb.jpg
+- id: h.9p0de6485njc_l
+  year: 2025
+  category: Papers
+  title: New paper out @ arXiv
+  summary: We have developed a unified Lagrangian and Hamiltonian formulation for all classical polarizable models
+    (also for nanoplasmonics) and multiscale polarizable QM/classical methods
+  body: <p>We have developed a unified Lagrangian and Hamiltonian formulation for all classical polarizable models
+    (also for nanoplasmonics) and multiscale polarizable QM/classical methods</p>
+  image: /img/dca5007222d0.png
+  link: https://arxiv.org/abs/2501.12070
+- id: h.mzpw3vpvsqg1_l
+  year: 2025
+  category: Talks & events
+  title: Invited Talk @ META2025
+  summary: I am happy to announce that I will attend META2025 as an invited speaker. See you in July in Malaga!
+  body: <p>I am happy to announce that I will attend META2025 as an invited speaker. <br/>See you in July in Malaga!</p>
+  image: /img/9a2f4b40c852.jpg
+- id: h.ncr5yccy9wjo_l
+  year: 2025
+  category: Talks & events
+  title: Seminar @ Rome High School
+  summary: 'I have been invited to hold a seminar at the Scientific High School "Righi" in Rome. Title: " Wave or
+    particle...Physics or Chemistry: That is the (Quantum) Question "'
+  body: '<p>I have been invited to hold a seminar at the Scientific High School "Righi" in Rome. Title: "<em>Wave
+    or particle...Physics or Chemistry: That is the (Quantum) Question</em>"</p>'
+  image: /img/c8280815dd31.jpg
+- id: h.f1ojn7mbete2_l
+  year: 2024
+  category: Group
+  title: 2 Post-Doc Openings
+  summary: There are two postdoc positions in my group to develop and apply theoretical methods for condensed phase
+    (focusing on eutectic solvents) [ link1 link2 ]
+  body: <p>There are two postdoc positions in my group to develop and apply theoretical methods for condensed phase
+    (focusing on eutectic solvents) [<a href="https://pica.cineca.it/uniroma2/f4-2024-0006/file/Bando_4a_fascia_Dip_Fisica_dott_Giovannini_PRIN_PNRR.pdf"
+    rel="noopener" target="_blank"><u>link1</u></a> <a href="https://pica.cineca.it/uniroma2/f3-2024-0024/file/Bando_3a_Fascia_Dip_Fisica_dott_Giovannini_PRIN_PNRR.pdf"
+    rel="noopener" target="_blank"><u>link2</u></a>]</p>
+  image: /img/d8c098679408.png
+  link: https://pica.cineca.it/uniroma2/f4-2024-0006/file/Bando_4a_fascia_Dip_Fisica_dott_Giovannini_PRIN_PNRR.pdf
+- id: h.p0vdphs0b2pw_l
+  year: 2024
+  category: Papers
+  title: New paper out @ arXiv
+  summary: We have developed a novel multiscale approach for nanoplasmonics coupling the boundary element method
+    and the fully atomistic ωFQFμ method.
+  body: <p>We have developed a novel multiscale approach for nanoplasmonics coupling the boundary element method
+    and the fully atomistic ωFQFμ method.</p>
+  image: /img/2efae8142111.png
+  link: https://arxiv.org/abs/2410.21168
+- id: h.nh24qxdn9w0t_l
+  year: 2024
+  category: Papers
+  title: New paper out @ JCTC
+  summary: Our paper focusing on a novel MCSCF/FQ approach for calculating the excitation energies of molecular
+    systems in solution has been published in JCTC.
+  body: <p>Our paper focusing on a novel MCSCF/FQ approach for calculating the excitation energies of molecular
+    systems in solution has been published in JCTC.</p>
+  image: /img/7425c4564407.png
+  link: https://pubs.acs.org/doi/full/10.1021/acs.jctc.4c01125
+- id: h.2vgqi47n0jg2_l
+  year: 2024
+  category: Papers
+  title: New paper out @ JPCC
+  summary: We developed a fully atomistic approach for describing solvent effects on the plasmonics of metal nanoparticles
+  body: <p>We developed a fully atomistic approach for describing solvent effects on the plasmonics of metal nanoparticles<br/></p>
+  image: /img/3acb4e6afee0.gif
+  link: https://doi.org/10.1021/acs.jpcc.4c04002
+- id: h.m2ltltisrh7l_l
+  year: 2024
+  category: Talks & events
+  title: European Researchers' Night
+  summary: I actively participated in the organization of the Material Science Degree stand of the University of
+    Rome Tor Vergata for the 2024 European Researchers’ Night.
+  body: <p>I actively participated in the organization of the Material Science Degree stand of the University of
+    Rome Tor Vergata for the 2024 European Researchers’ Night.<br/></p>
+  image: /img/4f87d94ed623.png
+  link: https://www.instagram.com/p/DAdBk0coGFg/
+- id: h.xfw5mc5k2q37_l
+  year: 2024
+  category: Papers
+  title: New paper out @ Molecules
+  summary: Our paper on the UV/Vis absorption spectra of food colorants (anthocyanins and curcumin) in solution
+    has been published in Molecules.
+  body: <p>Our paper on the UV/Vis absorption spectra of food colorants (anthocyanins and curcumin) in solution
+    has been published in Molecules.</p>
+  image: /img/db9c89566174.png
+  link: https://doi.org/10.3390/molecules29184378
+- id: h.2nl8d526ipo2_l
+  year: 2024
+  category: Papers
+  title: New paper out @ JCP
+  summary: My first single-author paper has been published in the 2024 Emerging Investigators Special Collection
+    of the Journal of Chemical Physics.
+  body: <p>My first single-author paper has been published in the 2024 Emerging Investigators Special Collection
+    of the Journal of Chemical Physics.<br/></p>
+  link: https://doi.org/10.1063/5.0216596
+  image: /img/site/news/jcp2024-ksfeda.png
+- id: h.jbklyybqt370_l
+  year: 2024
+  category: Talks & events
+  title: Congress NanoInnovation 2024
+  summary: Last week (9 - 13 September 2024) I attended the NanoInnovation 2024 conference in Rome. I have presented
+    a perspective on the energy conversion in plasmonic materials
+  body: <p>Last week (9 - 13 September 2024) I attended the NanoInnovation 2024 conference in Rome. I have presented
+    a perspective on the energy conversion in plasmonic materials</p>
+  image: /img/97c057944028.png
+- id: h.i4lkknt98mul_l
+  year: 2024
+  category: Group
+  title: Patent Granted!
+  summary: Our Italian patent "In-silico process for identifying the design of a nanostructured plasmonic sensor"
+    has been granted!
+  body: <p>Our Italian patent "In-silico process for identifying the design of a nanostructured plasmonic sensor"
+    has been granted!</p>
+  image: /img/6ee295df3a9d.png
+- id: h.pjt4h5lgtkib_l
+  year: 2024
+  category: Papers
+  title: New paper out @ arXiv
+  summary: We developed a fully atomistic polarizable MCSCF/FQ approach for calculating the excitation energies
+    of molecular systems in solution.
+  body: <p>We developed a fully atomistic polarizable MCSCF/FQ approach for calculating the excitation energies
+    of molecular systems in solution.<br/></p>
+  image: /img/7425c4564407.png
+  link: https://arxiv.org/abs/2408.14891
+- id: h.hf6pnih9qzps_l
+  year: 2024
+  category: Awards & honours
+  title: RAMAN Award
+  summary: I am deeply honored and thrilled to receive the Raman Award for the Best Junior Researcher at the closing
+    ceremony of ICORS2024!
+  body: <p>I am deeply honored and thrilled to receive the Raman Award for the Best Junior Researcher at the closing
+    ceremony of ICORS2024!</p>
+  image: /img/201a913f665e.jpg
+- id: h.bea28tjvhv7f_l
+  year: 2024
+  category: Papers
+  title: New paper out @ arXiv
+  summary: We developed a fully atomistic approach for describing solvent effects on the plasmonics of metal nanoparticles
+  body: <p>We developed a fully atomistic approach for describing solvent effects on the plasmonics of metal nanoparticles<br/></p>
+  image: /img/badef54a37c8.png
+  link: https://arxiv.org/abs/2407.02650
+- id: h.qygz0wql75si_l
+  year: 2024
+  category: Talks & events
+  title: Conference NanoPlasm 2024
+  summary: Last week (17 - 22 June 2024) I attended the NanoPlasm 2024 conference. Awesome science, new collaborations,
+    and new friends in a wonderful location!
+  body: <p>Last week (17 - 22 June 2024) I attended the NanoPlasm 2024 conference. Awesome science, new collaborations,
+    and new friends in a wonderful location!</p>
+  image: /img/9015ae51ee43.jpg
+  link: https://www.nanoplasmconference.com/
+- id: h.q70f4e6w23md_l
+  year: 2024
+  category: Papers
+  title: New paper out @ arXiv!
+  summary: Our paper on the Real-Time extension of the fully atomistic approaches for plasmonics is out @arXiv
+  body: <p>Our paper on the Real-Time extension of the fully atomistic approaches for plasmonics is out @arXiv<br/></p>
+  image: /img/39b03abd4ebd.png
+  link: https://arxiv.org/abs/2406.10926
+- id: h.gge4b2hl56yl_l
+  year: 2024
+  category: Group
+  title: Assistant Professor (TT) University of Rome Tor Vergata
+  summary: On 3rd June 2024, I started my new position as a tenure-track assistant professor in the Department of
+    Physics at the University of Rome Tor Vergata
+  body: <p>On 3rd June 2024, I started my new position as a tenure-track assistant professor in the Department of
+    Physics at the University of Rome Tor Vergata</p>
+  image: /img/460f7e61147c.jpg
+- id: h.y6b9qnyopg3u_l
+  year: 2024
+  category: Awards & honours
+  title: IUPAC Young Observer for Italy
+  summary: I was selected by the National NAO-CNR Commission for IUPAC as one of the Italian IUPAC Young Observers
+    at the 53rd IUPAC General Assembly.
+  body: <p>I was selected by the National NAO-CNR Commission for IUPAC as one of the Italian IUPAC Young Observers
+    at the 53rd IUPAC General Assembly.</p>
+  image: /img/495ec9b5321c.jpg
+- id: h.dcdyfx669vrf_l
+  year: 2024
+  category: Papers
+  title: New paper published @ Nanoscale Advances!
+  summary: Our paper on multiscale modeling of surface-enhanced fluorescence has been published in the Nanoscale
+    Advances
+  body: <p>Our paper on multiscale modeling of surface-enhanced fluorescence has been published in the Nanoscale
+    Advances <br/></p>
+  image: /img/b78338ba2564.png
+  link: https://doi.org/10.1039/D4NA00080C
+- id: h.gmirv0rpcw1w_l
+  year: 2024
+  category: Papers
+  title: New paper published @ JPCB
+  summary: Our paper on the role of conformational sampling in computational spectroscopy of aqueous solutions has
+    been published in the Journal of Physical Chemistry B
+  body: <p>Our paper on the role of conformational sampling in computational spectroscopy of aqueous solutions has
+    been published in the Journal of Physical Chemistry B <br/></p>
+  image: /img/a3b68234f031.png
+  link: https://doi.org/10.1021/acs.jpcb.4c01443
+- id: h.8fq7apunlm7b_l
+  year: 2024
+  category: Papers
+  title: TD-MLDFT published @JCTC
+  summary: Our paper on Time-Dependent Multilevel DFT has been published in the Journal of Chemical Theory and Computation
+  body: <p>Our paper on Time-Dependent Multilevel DFT has been published in the Journal of Chemical Theory and Computation
+    <br/></p>
+  link: https://doi.org/10.1021/acs.jctc.4c00041
+  image: /img/site/news/jctc2024-tdmldft.jpg
+- id: h.th9asvl1qeve_l
+  year: 2024
+  category: Awards & honours
+  title: CAS Future Leaders - Top 100
+  summary: I have been selected as one of the early-career researchers (top 10%) in the CAS Future Leaders 2024
+    Top 100 program, one of the most prestigious recognition for young researchers
+  body: <p>I have been selected as one of the early-career researchers (top 10%) in the CAS Future Leaders 2024
+    Top 100 program, one of the most prestigious recognition for young researchers</p>
+  image: /img/2734774d5166.png
+  link: https://www.cas.org/about/futureleaders

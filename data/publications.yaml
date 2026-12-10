@@ -1,0 +1,838 @@
+# Publications, newest first. Add new papers at the TOP.
+# Fields: num (number), year, title, authors (* = corresponding), journal, doi, image (optional),
+#         areas (list of research-area slugs, at most 3, main one first; if missing they are guessed from the title)
+#         arxiv (optional, arXiv id like 2510.12731: adds an "arXiv" button)
+#         data (optional, Zenodo DOI like 10.5281/zenodo.24056364: adds a "Data" button)
+#         code (optional, full URL of the repository, e.g. GitHub: adds a "Code" button)
+- num: 96
+  year: 2026
+  title: Theoretical Foundations of Goldene Plasmonics
+  authors: J. Aragón Sánchez, D. Corona, T. Giovannini*, O. Pulci, M. Palummo
+  journal: Nano Lett., 2026, ASAP
+  doi: 10.1021/acs.nanolett.6c03775
+  areas: [nanoplasmonics, electronic-structure, computational-spectroscopy]
+  data: 10.5281/zenodo.24054933
+  image: /img/site/toc/pub-096.png
+- num: 95
+  year: 2026
+  title: The Role of Atomistic Tip Morphology in Tip-Enhanced Electronic Energy Transfer
+  authors: P. Grobas Illobre, S. Sodomaco, P. Lafiosca, T. Giovannini*, C. Cappelli
+  journal: Nano Lett. 2026, 26, 14907-14913
+  doi: 10.1021/acs.nanolett.6c03248
+  areas: [surface-enhanced-spectroscopies, nanoplasmonics, multiscale-models]
+  image: /img/site/toc/pub-095.png
+- num: 94
+  year: 2026
+  title: Atomistic Nanoplasmonics from Bulk Permittivity
+  authors: T. Giovannini*
+  journal: ACS Nanosci. Au, 2026, ASAP
+  doi: 10.1021/acsnanoscienceau.6c00117
+  areas: [nanoplasmonics, computational-spectroscopy, chirality]
+  data: 10.5281/zenodo.24056364
+  image: /img/site/toc/pub-094.png
+- num: 93
+  year: 2026
+  title: The Electrodynamical Nature of Chiral Nanoplasmonics from the Quantum Regime to the Mesoscale
+  authors: V. Saroka, L. Cupellini, N. Maccaferri, A. Fortunelli, T. Giovannini*
+  journal: J. Am. Chem. Soc., 2026, ASAP
+  doi: 10.1021/jacs.6c07763
+  areas: [nanoplasmonics, chirality, computational-spectroscopy]
+  arxiv: '2603.26649'
+  data: 10.5281/zenodo.20607508
+  image: /img/site/toc/pub-093.png
+- num: 92
+  year: 2026
+  title: Unveiling the Molecular Driving Forces of Pollutant Extraction by Hydrophobic Eutectic Solvents
+  authors: S. Gómez, U. Ali, A. Muroni, A. Mele, M. E. Di Pietro, T. Giovannini*
+  journal: J. Phys. Chem. B, 2026, 130, 10571-10581
+  doi: 10.1021/acs.jpcb.6c04088
+  areas: [multiscale-models, electronic-structure]
+  arxiv: '2604.22674'
+  image: /img/site/toc/pub-092.png
+- num: 91
+  year: 2026
+  title: 'From Nano- to Picocavities: The Role of Atomistic Features'
+  authors: T. Giovannini*, L. Bonatti, L. Nicoli, S. Corni, C. Cappelli
+  journal: Small Struct., 2026, 7, e70604
+  doi: 10.1002/sstr.70604
+  areas: [nanoplasmonics, surface-enhanced-spectroscopies]
+  image: /img/site/toc/pub-091.png
+- num: 90
+  year: 2026
+  title: Strong light–matter interactions in hybrid polaritonic systems
+  authors: B. Johns, A. Schirato, F. Toffoletti, T. Giovannini, M. Vanzan, M. Marsili, G. Parolin, G. Dall’Osto, A. K. Poonia,
+    C. Cappelli, F. Baletto, S. Corni, E. Collini, M. Maiuri, N. Maccaferri
+  journal: Chem. Commun., 2026, 62, 18861-18883
+  doi: 10.1039/d6cc02672a
+  areas: [nanoplasmonics, electronic-structure]
+  arxiv: '2605.01583'
+  image: /img/site/toc/pub-090-20261124210639.png
+- num: 89
+  year: 2026
+  title: In-situ SERS Reveals Nickel Hydroxide Formation in PtRuNi Catalysts Enhancing Hydrogen Oxidation
+  authors: K. Tao, M. Han, L. Jiang, S. Jin, T. Giovannini, D. Garoli, Z. Zhao, H. Jin
+  journal: Nanoscale Adv., 2026, 8, 3761-3768
+  doi: 10.1039/d6na00164e
+  areas: [surface-enhanced-spectroscopies, electronic-structure]
+  image: /img/site/toc/pub-089-20261124210638.png
+- num: 88
+  year: 2026
+  title: Layered Bimetal Nanoporous Platforms for SERS Sensing
+  authors: Y. Zou, A. Sapunova, T. Giovannini, C. Wang, H. Jin, V. Caligiuri, A. Schirato, L. Bursi, S. Weng, A. Douaki, G.
+    Lanzavecchia, I. Marri, R. Krahne, N. Maccaferri, Z. Zheng, S. Jin, D. Garoli
+  journal: Adv. Mater. Interfaces, 2026, 13, e70543
+  doi: 10.1002/admi.70543
+  areas: [surface-enhanced-spectroscopies, nanoplasmonics]
+  arxiv: '2510.14706'
+  image: /img/site/toc/pub-088.png
+- num: 87
+  year: 2026
+  title: Multilevel DFT Response Theory
+  authors: A. Barlini, J. Bloino, H. Koch, T. Giovannini*
+  journal: J. Chem. Theory Comput. 2026, 22, 5649-5662
+  doi: 10.1021/acs.jctc.6c00255
+  areas: [electronic-structure, multiscale-models, computational-spectroscopy]
+  arxiv: '2602.09790'
+  image: /img/site/toc/pub-087.png
+- num: 86
+  year: 2026
+  title: Molecular contributions to the thermal neutron cross sections of O2, N2, and air
+  authors: M. Simoni, F. Fernandez-Alonso, T. Giovannini, M. Krzystyniak, J.I. Marquez Damian, A. Marsicano, M. Martellucci,
+    T. Minniti, R. Senesi, M. Sorbara, G. Romanelli
+  journal: J. Chem. Phys. 2026, 164, 134109
+  doi: 10.1063/5.0324136
+  areas: [computational-spectroscopy, electronic-structure]
+  image: /img/site/toc/pub-086-20261124210636.png
+- num: 85
+  year: 2026
+  title: 'eT 2.0: An efficient open-source molecular electronic structure program'
+  authors: S. D. Folkestad, E. F. Kjønstad, A. C. Paul, R. H. Myhre, R. Alessandro, S. Angelico, A. Balbi, A. Barlini, A.
+    Bianchi, C. Cappelli, M. Castagnola, S. Coriani, Y. El Moutaoukal, T. Giovannini, L. Goletto, T. S. Haugland, D. Hollas,
+    I.-M. Høyvik, M. T. Lexander, D. Lipovec, G. Marrazzini, T. Moitra, Y. Os, R. Paul, J. Pedersen, M. Rinaldi, R. R. Riso,
+    S. Roet, E. Ronca, F. Rossi, B. S. Sannes, A. K. Schnack-Petersen, A. S. Skeidsvoll, L. Stoll, G. Thiam, J. H. M. Trabski,
+    H. Koch
+  journal: J. Chem. Phys. 2026, 164, 132501
+  doi: 10.1063/5.0309334
+  areas: [electronic-structure]
+  arxiv: '2510.24156'
+  code: https://gitlab.com/eT-program/eT
+  image: /img/site/software/et-logo.svg
+- num: 84
+  year: 2026
+  title: Electric Field Enhancements and Hot Spots in Amorphous Carbon Materials
+  authors: P. Grobas Illobre, G. Conter, L. Bonatti, T. Giovannini*, A. Fortunelli, C. Cappelli
+  journal: Small Struct. 2026, 7, e202500733
+  doi: 10.1002/sstr.202500733
+  areas: [nanoplasmonics, surface-enhanced-spectroscopies]
+  image: /img/site/toc/pub-084-20261124210635.png
+- num: 83
+  year: 2026
+  title: 'plasmonX: an Open-Source Code for Nanoplasmonics'
+  authors: T. Giovannini*, P. Lafiosca, P. Grobas Illobre, L. Nicoli, L. Bonatti, S. Corni, C. Cappelli
+  journal: Comput. Phys. Commun. 2026, 322, 110035
+  doi: 10.1016/j.cpc.2026.110035
+  areas: [nanoplasmonics]
+  arxiv: '2510.12731'
+  code: https://github.com/plasmonX/plasmonX
+  image: /img/site/software/plasmonx-logo.png
+- num: 82
+  year: 2026
+  title: 'Vertical Excitation Energies of Embedded Systems: The Vertical Excitation Model (VEM) within Polarizable QM/MM'
+  authors: C. Sepali, P. Lafiosca, L. Goletto, T. Giovannini, C. Cappelli
+  journal: J. Chem. Phys. 2026, 164, 044115
+  doi: 10.1063/5.0310192
+  areas: [multiscale-models, computational-spectroscopy]
+  arxiv: '2511.02429'
+  image: /img/site/toc/pub-082.png
+- num: 81
+  year: 2026
+  title: Morphology-modified contributions of electronic transitions to the optical response of plasmonic nanoporous gold metamaterial
+  authors: T. Tapani, J. M. Pettersson, N. Henriksson, C. M. Brunner, A. C. Zimmermann, E. Zäll, N. V. Hauff, L. Das, A. Sapunova,
+    G. Balestra, M. Cuscunà, A. De Andres, T. Giovannini, D. Garoli, N. Maccaferri
+  journal: Nat. Commun. 2026, 17, 829
+  doi: 10.1038/s41467-026-68506-0
+  areas: [nanoplasmonics, computational-spectroscopy]
+  arxiv: '2506.08536'
+  image: /img/site/toc/pub-081-20261124210634.png
+- num: 80
+  year: 2026
+  title: Atomistic QM/Classical Modeling of Surface-Enhanced IR Absorption
+  authors: S. Sodomaco, P. Lafiosca, T. Giovannini*, C. Cappelli
+  journal: J. Phys. Chem. C 2026, 130, 1919-1930
+  doi: 10.1021/acs.jpcc.5c07549
+  areas: [surface-enhanced-spectroscopies, multiscale-models, computational-spectroscopy]
+  arxiv: '2511.02708'
+  image: /img/site/toc/pub-080.png
+- num: 79
+  year: 2025
+  title: 'The UV-Visible Absorption Spectra of Coumarin and Nile Red in Aqueous Solution: A polarizable QM/MM study'
+  authors: T. Giovannini*, M. Ambrosetti, C. Cappelli
+  journal: Molecules 2025, 30, 4675
+  doi: 10.3390/molecules30244675
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/b8777c6eef1e.png
+- num: 78
+  year: 2025
+  title: On the Energy Contributions Driving Pyridine Adsorption on Silver and Gold Nanoparticles
+  authors: T. Giovannini*
+  journal: Nanomaterials 2025, 15, 1720
+  doi: 10.3390/nano15221720
+  areas: [surface-enhanced-spectroscopies, electronic-structure]
+  image: /img/site/toc/pub-078.png
+- num: 77
+  year: 2025
+  title: 'Fully Atomistic Modeling in Computational Spectroscopy: Tryptophan in Aqueous Solution as a Test Case'
+  authors: M. Trinari, C. Sepali, T. Giovannini, C. Cappelli
+  journal: J. Phys. Chem. A 2025, 129, 10323-10338
+  doi: 10.1021/acs.jpca.5c04511
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-077.png
+- num: 76
+  year: 2025
+  title: The Optical Response of Aromatic Cyclocarbons
+  authors: S. Grillo, O. Pulci, T. Giovannini*
+  journal: Chem. Sci., 2025, 16, 22465-22472
+  doi: 10.1039/D5SC05519A
+  areas: [electronic-structure, computational-spectroscopy]
+  image: /img/site/toc/pub-076.png
+- num: 75
+  year: 2025
+  title: 'Vibrational Spectroscopy of Triple 13C18O15N Isotope-Edited N-Methylacetamide: Interplay between Experiment and
+    Theory (IR, Raman, UVRR)'
+  authors: L. Supovec, S. Gómez, T. Giovannini, C. Cappelli, S. Schlücker
+  journal: J. Phys. Chem. A 2025, 129, 9777-9787
+  doi: 10.1021/acs.jpca.5c03637
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-075-20261124210633.png
+- num: 74
+  year: 2025
+  title: The Electric Field Morphology of Plasmonic Picocavities
+  authors: T. Giovannini*, L. Nicoli, S. Corni, C. Cappelli
+  journal: Nano Lett. 2025, 25, 10802-10808
+  doi: 10.1021/acs.nanolett.5c01999
+  areas: [nanoplasmonics, surface-enhanced-spectroscopies]
+  image: /img/site/toc/pub-074.png
+- num: 73
+  year: 2025
+  title: Quantum dynamics of dissipative polarizable media
+  authors: F. E. Quintela Rodriguez, P. Lafiosca, T. Giovannini, C. Cappelli
+  journal: Phys. Rev. B. 2025, 111, 235144
+  doi: 10.1103/nxs1-rhqx
+  areas: [multiscale-models, nanoplasmonics]
+  arxiv: '2501.12070'
+  image: /img/1eb2d5a231fb.png
+- num: 72
+  year: 2025
+  title: 'Modeling Infrared and Vibrational Circular Dichroism Spectra of Complex Systems: the DFTB/Fluctuating Charges Route'
+  authors: P. Lafiosca, S. Gomez, L. Melega, T. Giovannini, C. Cappelli
+  journal: Phys. Chem. Chem. Phys. 2025, 27, 11198-11209
+  doi: 10.1039/D5CP00228A
+  areas: [chirality, multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-072.png
+- num: 71
+  year: 2025
+  title: 'Modeling Raman Spectra in Complex Environments: From Solutions to Surface-Enhanced Raman Scattering'
+  authors: T. Giovannini, S. Gomez, C. Cappelli
+  journal: J. Phys. Chem. Lett. 2025, 16, 3106−3121
+  doi: 10.1021/acs.jpclett.4c03591
+  areas: [multiscale-models, surface-enhanced-spectroscopies, computational-spectroscopy]
+  image: /img/site/toc/pub-071.png
+- num: 70
+  year: 2025
+  title: 'Multiscale Modeling of Surface Enhanced Raman Scattering: a Hybrid Atomistic-Continuum QM/Classical Approach'
+  authors: P. Grobas Illobre, L. Bonatti, P. Lafiosca, T. Giovannini*, C. Cappelli
+  journal: J. Chem. Phys. 2025, 162, 044103
+  doi: 10.1063/5.0245629
+  areas: [surface-enhanced-spectroscopies, multiscale-models, computational-spectroscopy]
+  arxiv: '2410.21168'
+  image: /img/site/toc/pub-070-20261124210631.png
+- num: 69
+  year: 2024
+  title: Fully Polarizable Multiconfigurational Self-Consistent Field/Fluctuating Charge Approach
+  authors: C. Sepali, L. Goletto, P. Lafiosca, M. Rinaldi, T. Giovannini, C. Cappelli
+  journal: J. Chem. Theory Comput. 2024, 20, 9954-9967
+  doi: 10.1021/acs.jctc.4c01125
+  areas: [multiscale-models, electronic-structure, computational-spectroscopy]
+  arxiv: '2408.14891'
+  image: /img/site/toc/pub-069-20261124210630.png
+- num: 68
+  year: 2024
+  title: Real-Time Formulation of Atomistic Electromagnetic Models for Plasmonics
+  authors: P. Lafiosca, L. Nicoli, S. Pipolo, S. Corni, T. Giovannini*, C. Cappelli
+  journal: J. Phys. Chem. C 2024, 128, 17513-17525
+  doi: 10.1021/acs.jpcc.4c04002
+  areas: [nanoplasmonics]
+  arxiv: '2406.10926'
+  image: /img/site/toc/pub-068-20261124210629.png
+- num: 67
+  year: 2024
+  title: Atomistic Multiscale Modeling of Colloidal Plasmonic Nanoparticles
+  authors: L. Nicoli, S. Sodomaco, P. Lafiosca, T. Giovannini*, C. Cappelli
+  journal: ACS Phys. Chem. Au 2024, 4, 669-678
+  doi: 10.1021/acsphyschemau.4c00052
+  areas: [nanoplasmonics, multiscale-models]
+  arxiv: '2407.02650'
+  image: /img/site/toc/pub-067.png
+- num: 66
+  year: 2024
+  title: 'Modeling UV/Vis Absorption Spectra of Food Colorants in Solution: Anthocyanins and Curcumin as Case Studies'
+  authors: S. Gomez, P. Lafiosca, T. Giovannini*
+  journal: Molecules 2024, 29, 4378
+  doi: 10.3390/molecules29184378
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-066.png
+- num: 65
+  year: 2024
+  title: Kohn–Sham fragment energy decomposition analysis
+  authors: T. Giovannini*
+  journal: J. Chem. Phys. 2024, 161, 104110
+  doi: /10.1063/5.0216596
+  areas: [electronic-structure]
+  image: /img/site/toc/pub-065.png
+- num: 64
+  year: 2024
+  title: Multiscale modeling of surface enhanced fluorescence
+  authors: P. Grobas Illobre, P. Lafiosca, T. Guidone, F. Mazza, T. Giovannini*, C. Cappelli
+  journal: Nanoscale Adv. 2024, 6, 3410-3425
+  doi: 10.1039/D4NA00080C
+  areas: [surface-enhanced-spectroscopies, multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-064.png
+- num: 63
+  year: 2024
+  title: 'Computational Spectroscopy of Aqueous Solutions: The Underlying Role of Conformational Sampling'
+  authors: C. Sepali, S. Gomez, E. Grifoni, T. Giovannini, C. Cappelli
+  journal: J. Phys. Chem. B 2024, 128, 5083-5091
+  doi: 10.1021/acs.jpcb.4c01443
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-063.png
+- num: 62
+  year: 2024
+  title: Time-Dependent Multilevel Density Functional Theory
+  authors: T. Giovannini*, M. Scavino, H. Koch
+  journal: J. Chem. Theory Comput. 2024, 20, 3601−3612
+  doi: 10.1021/acs.jctc.4c00041
+  areas: [electronic-structure, multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-062.png
+- num: 61
+  year: 2024
+  title: 'Deciphering the structure of deep eutectic solvents: A Computational Study from the solute''s viewpoint'
+  authors: C. Sepali, S. Skoko, L. Guglielmero, T. Giovannini, A. Mezzetta, F. D'Andrea, C. S. Pomelli, L. Guazzelli, C. Cappelli
+  journal: J. Mol. Liq., 2024, 399, 124326
+  doi: 10.1016/j.molliq.2024.124326
+  areas: [multiscale-models]
+  image: /img/site/toc/pub-061-20261124210628.png
+- num: 60
+  year: 2024
+  title: Close-Up Look at Electronic Spectroscopic Signatures of Common Pharmaceuticals in Solution
+  authors: S. Gomez, M. Ambrosetti, T. Giovannini, C. Cappelli
+  journal: J. Phys. Chem. B, 2024, 128, 2432-2446
+  doi: 10.1021/acs.jpcb.3c07795
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-060.png
+- num: 59
+  year: 2024
+  title: Multiscale Frozen Density Embedding/Molecular Mechanics Approach for Simulating Magnetic Response Properties of Solvated
+    Systems
+  authors: P. Lafiosca, F. Rossi, F. Egidi, T. Giovannini, C. Cappelli
+  journal: J. Chem. Theory Comput., 2024, 20, 266-279
+  doi: 10.1021/acs.jctc.3c00850
+  areas: [multiscale-models, computational-spectroscopy, electronic-structure]
+  image: /img/site/toc/pub-059.png
+- num: 58
+  year: 2024
+  title: Effective fully polarizable QM/MM approaches to compute Raman and Raman Optical Activity spectra in aqueous solution
+  authors: C. Sepali, P. Lafiosca, S. Gomez, T. Giovannini, C. Cappelli
+  journal: Spectrochim. Acta A, 2024, 305, 123485
+  doi: 10.1016/j.saa.2023.123485
+  areas: [multiscale-models, chirality, computational-spectroscopy]
+  image: /img/site/toc/pub-058-20261124210834.png
+- num: 57
+  year: 2023
+  title: Computational Insights into the Adsorption of Ligands on Gold Nanosurfaces
+  authors: S. Sodomaco, S. Gomez, T. Giovannini, C. Cappelli
+  journal: J. Phys. Chem. A, 2023, 127, 10282-10294
+  doi: 10.1021/acs.jpca.3c05560
+  areas: [multiscale-models, nanoplasmonics, electronic-structure]
+  image: /img/site/toc/pub-057-20261124210626.png
+- num: 56
+  year: 2023
+  title: 'Strong Coupling in Chiral Cavities: Nonperturbative Framework for Enantiomer Discrimination'
+  authors: R. R. Riso, L. Grazioli, E. Ronca, T. Giovannini, H. Koch
+  journal: Phys. Rev. X, 2023, 13, 031002
+  doi: 10.1103/PhysRevX.13.031002
+  areas: [chirality, electronic-structure]
+  arxiv: '2209.01987'
+  image: /img/site/toc/pub-056-20261124210625.png
+- num: 55
+  year: 2023
+  title: 'Fully Atomistic Modeling of Plasmonic Bimetallic Nanoparticles: Nanoalloys and Core-Shell Systems'
+  authors: L. Nicoli, P. Lafiosca, P. Grobas Illobre, L. Bonatti, T. Giovannini*, C. Cappelli
+  journal: Front. Photonics, 2023, 4, 1199598
+  doi: 10.3389/fphot.2023.1199598
+  areas: [nanoplasmonics]
+  image: /img/site/toc/pub-055-20261124210624.png
+- num: 54
+  year: 2023
+  title: QM/Classical Modeling of Surface Enhanced Raman Scattering Based on Atomistic Electromagnetic Models
+  authors: P. Lafiosca, L. Nicoli, L. Bonatti, T. Giovannini*, S. Corni, C. Cappelli
+  journal: J. Chem. Theory Comput., 2023, 19, 3616-3633
+  doi: 10.1021/acs.jctc.3c00177
+  areas: [surface-enhanced-spectroscopies, multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-054.png
+- num: 53
+  year: 2023
+  title: Continuum vs Atomistic Approaches to Computational Spectroscopy of Solvated Systems
+  authors: T. Giovannini, C. Cappelli
+  journal: Chem. Commun ., 2023, 59, 5644-5660
+  doi: 10.1039/d2cc07079k
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-053.png
+- num: 52
+  year: 2023
+  title: Towards a Cost-Effective Modeling of Fluorescence in the Condensed Phase
+  authors: S. Skoko, C. Micheletti, E. Grifoni, F. Egidi, T. Giovannini, A. Pucci, C. Cappelli
+  journal: Dyes Pigm., 2023, 215, 111227
+  doi: 10.1016/j.dyepig.2023.111227
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/b12977f462d6.jpg
+- num: 51
+  year: 2023
+  title: Water maintains the UV-Vis spectral features during the insertion of anionic naproxen and ibuprofen into model cell
+    membranes
+  authors: N. Rojas-Valencia, Natalia, S. Gomez, T. Giovannini, C. Cappelli, A. Restrepo, F. Nunez-Zarur
+  journal: J. Phys. Chem. B, 2023, 127, 2146-2155
+  doi: 10.1021/acs.jpcb.2c08332
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-051-20261124210623.png
+- num: 50
+  year: 2023
+  title: Integrated Multiscale Multilevel Approach to Open Shell Molecular Systems
+  authors: T. Giovannini*, G. Marrazzini, M. Scavino, H. Koch, C. Cappelli
+  journal: J. Chem. Theory Comput., 2023, 19, 1446-1456
+  doi: 10.1021/acs.jctc.2c00805
+  areas: [electronic-structure, multiscale-models]
+  image: /img/site/toc/pub-050.png
+- num: 49
+  year: 2023
+  title: 'UV-Resonance Raman Spectra of Systems in Complex Environments: A Multiscale Modeling applied to Doxorubicin intercalated
+    into DNA'
+  authors: S. Gomez, P. Lafiosca, F. Egidi, T. Giovannini, C. Cappelli
+  journal: J. Chem. Inf. Model., 2023, 63, 1208-1217
+  doi: 10.1021/acs.jcim.2c01495
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-049-20261124210621.png
+- num: 48
+  year: 2023
+  title: Strain-induced plasmon confinement in polycrystalline graphene
+  authors: S. Zanotto, L. Bonatti, M. F. Pantano, V. Miseikis, G. Speranza, T. Giovannini, C. Coletti, C. Cappelli, A. Tredicucci,
+    A. Toncelli
+  journal: ACS Photonics, 2023, 10, 394–400
+  doi: 10.1021/acsphotonics.2c01157
+  areas: [nanoplasmonics]
+  image: /img/site/toc/pub-048-20261124210620.png
+- num: 47
+  year: 2023
+  title: Multiple Facets of Modeling Electronic Absorption Spectra of Systems in Solution
+  authors: S. Gomez, T. Giovannini, C. Cappelli
+  journal: ACS Phys. Chem. Au, 2023, 3, 1-16
+  doi: 10.1021/acsphyschemau.2c00050
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-047.png
+- num: 46
+  year: 2022
+  title: Assessing the Quality of QM/MM Approaches to Describe Vacuo-to-water Solvatochromic Shifts
+  authors: L. Nicoli, T. Giovannini*, C. Cappelli
+  journal: J. Chem. Phys., 2022, 157, 214101
+  doi: 10.1063/5.0118664
+  areas: [multiscale-models, computational-spectroscopy]
+  arxiv: '2210.15412'
+  image: /img/site/toc/pub-046.png
+- num: 45
+  year: 2022
+  title: 'Linear Response Properties of Solvated Systems: A Computational Study'
+  authors: L. Goletto, S. Gomez, J. H. Andersen, H. Koch, T. Giovannini*
+  journal: Phys. Chem. Chem. Phys., 2022, 24, 27866-27878
+  doi: 10.1039/D2CP04512E
+  areas: [multiscale-models, computational-spectroscopy]
+  arxiv: '2210.16201'
+  data: 10.5281/zenodo.7230202
+  image: /img/site/toc/pub-045.png
+- num: 44
+  year: 2022
+  title: Do We Really Need Quantum Mechanics to Describe Plasmonic Properties of Metal Nanostructures?
+  authors: T. Giovannini*, L. Bonatti, P. Lafiosca, L. Nicoli, M. Castagnola, P. Grobas Illobre, S. Corni, C. Cappelli
+  journal: ACS Photonics, 2022, 9, 3025−3034
+  doi: 10.1021/acsphotonics.2c00761
+  areas: [nanoplasmonics]
+  image: /img/site/toc/pub-044.png
+- num: 43
+  year: 2022
+  title: Fragment Localized Molecular Orbitals
+  authors: T. Giovannini*, H. Koch
+  journal: J. Chem. Theory Comput., 2022, 18, 4806−4813
+  doi: 10.1021/acs.jctc.2c00359
+  areas: [electronic-structure]
+  image: /img/site/toc/pub-043.png
+- num: 42
+  year: 2022
+  title: Amide Spectral Fingerprints are Hydrogen Bonding-Mediated
+  authors: S. Gomez, C. Bottari, F. Egidi, T. Giovannini, B. Rossi; C. Cappelli
+  journal: J. Phys. Chem. Lett., 2022, 13, 6200-6207
+  doi: 10.1021/acs.jpclett.2c01277
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-042-20261124210619.png
+- num: 41
+  year: 2022
+  title: In-silico design of graphene plasmonic hot-spots
+  authors: L. Bonatti, L. Nicoli, T. Giovannini*, C. Cappelli
+  journal: Nanoscale Adv., 2022, 4, 2294-2302
+  doi: 10.1039/D2NA00088A
+  areas: [nanoplasmonics, surface-enhanced-spectroscopies]
+  image: /img/site/toc/pub-041.png
+- num: 40
+  year: 2022
+  title: Computational hints for the simultaneous spectroscopic detection of common contaminants in water
+  authors: L. Uribe, S. Gomez, F. Egidi, T. Giovannini, A. Restrepo
+  journal: J. Mol. Liq., 2022, 355, 118908
+  doi: 10.1016/j.molliq.2022.118908
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-040-20261124210618.png
+- num: 39
+  year: 2022
+  title: 'Absorption Properties of Large Complex Molecular Systems: The DFTB/Fluctuating Charge Approach'
+  authors: P. Lafiosca, S. Gomez, T. Giovannini*, C. Cappelli
+  journal: J. Chem. Theory Comput., 2022, 18, 1765-1779
+  doi: 10.1021/acs.jctc.1c01066
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-039.png
+- num: 38
+  year: 2022
+  title: Ring Vibrations to Sense Anionic Ibuprofen in Aqueous Solution as Revealed by Resonance Raman
+  authors: S. Gomez, N. Rojas-Valencia, T. Giovannini, A. Restrepo, C. Cappelli
+  journal: Molecules, 2022, 27, 442
+  doi: 10.3390/molecules27020442
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-038-20261124210617.png
+- num: 37
+  year: 2022
+  title: 'Unlocking the Power of Resonance Raman Spectroscopy: the Case of Amides in Aqueous Solution'
+  authors: S. Gomez, F. Egidi, A. Puglisi, T. Giovannini, B. Rossi, C. Cappelli
+  journal: J. Mol. Liq., 2022, 346, 117841
+  doi: 10.1016/j.molliq.2021.117841
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/101e79f62287.png
+- num: 36
+  year: 2021
+  title: Going Beyond the Limits of Classical Atomistic Modeling of Plasmonic Nanostructures
+  authors: P. Lafiosca, T. Giovannini, M. Benzi, C. Cappelli
+  journal: J. Phys. Chem. C, 2021, 125, 23848-23863
+  doi: 10.1021/acs.jpcc.1c04716
+  areas: [nanoplasmonics]
+  arxiv: '2103.00438'
+  image: /img/site/toc/pub-036.png
+- num: 35
+  year: 2021
+  title: Quantum Mechanics/Fluctuating Charge Protocol to Compute Solvatochromic Shifts
+  authors: M. Ambrosetti, S. Skoko, T. Giovannini*, C. Cappelli
+  journal: J. Chem. Theory Comput., 2021, 17, 7146-7156
+  doi: 10.1021/acs.jctc.1c00763
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-035.png
+- num: 34
+  year: 2021
+  title: Strong Coupling between Localized Surface Plasmons and Molecules by Coupled Cluster Theory
+  authors: J. Fregoni, T. S. Haugland, S. Pipolo, T. Giovannini, H. Koch, S. Corni
+  journal: Nano Lett., 2021, 21, 6664-6670
+  doi: 10.1021/acs.nanolett.1c02162
+  areas: [electronic-structure, nanoplasmonics]
+  arxiv: '2107.05282'
+  image: /img/site/toc/pub-034-20261124210615.png
+- num: 33
+  year: 2021
+  title: An efficient and robust procedure to calculate absorption spectra of aqueous charged species applied to NO-2
+  authors: L. Uribe, S. Gomez, T. Giovannini, F. Egidi, A. Restrepo
+  journal: Phys. Chem. Chem. Phys., 2021, 23, 14857-14872
+  doi: 10.1039/D1CP00652E
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-033-20261124210614.png
+- num: 32
+  year: 2021
+  title: A polarizable three-layer frozen density embedding/molecular mechanics approach
+  authors: F. Egidi, S. Angelico, P. Lafiosca, T. Giovannini, C. Cappelli
+  journal: J. Chem. Phys., 2021, 154, 164107
+  doi: 10.1063/5.0045574
+  areas: [multiscale-models, electronic-structure]
+  image: /img/site/toc/pub-032-20261124210612.png
+- num: 31
+  year: 2021
+  title: On the Transition from a Biomimetic Molecular Switch to a Rotary Molecular Motor
+  authors: M. Paolino, T. Giovannini, M. Manathunga, L. Latterini, G. Zampini, R. Pierron, J. Leonard, S. Fusi, G. Giorgi,
+    G. Giuliani, A. Cappelli, C. Cappelli, M. Olivucci
+  journal: J. Phys. Chem. Lett., 2021, 12, 3875-3884
+  doi: 10.1021/acs.jpclett.1c00526
+  areas: [multiscale-models, electronic-structure, computational-spectroscopy]
+  image: /img/site/toc/pub-031-20261124210611.png
+- num: 30
+  year: 2021
+  title: 'Combining multilevel Hartree–Fock and multilevel coupled cluster approaches with molecular mechanics: a study of
+    electronic excitations in solutions'
+  authors: L. Goletto, T. Giovannini†, S. D. Folkestad, H. Koch
+  journal: Phys. Chem. Chem. Phys., 2021, 23, 4413-4425
+  doi: 10.1039/D0CP06359B
+  areas: [electronic-structure, multiscale-models]
+  arxiv: '2012.05583'
+  image: /img/site/toc/pub-030.png
+- num: 29
+  year: 2021
+  title: Multilevel Density Functional Theory
+  authors: G. Marrazzini, T. Giovannini†*, M. Scavino, F. Egidi, C. Cappelli, H. Koch
+  journal: J. Chem. Theory Comput., 2021, 17, 791-803
+  doi: 10.1021/acs.jctc.0c00940
+  areas: [electronic-structure, multiscale-models]
+  arxiv: '2009.05333'
+  image: /img/site/toc/pub-029.png
+- num: 28
+  year: 2021
+  title: Energy-Based Molecular Orbital Localization in a Specific Spatial Region
+  authors: T. Giovannini*, H. Koch
+  journal: J. Chem. Theory Comput., 2021, 17, 139-150
+  doi: 10.1021/acs.jctc.0c00737
+  areas: [electronic-structure]
+  arxiv: '2009.05330'
+  image: /img/site/toc/pub-028.png
+- num: 27
+  year: 2020
+  title: 'Simulating Absorption Spectra of Flavonoids in Aqueous Solution: A Polarizable QM/MM Study'
+  authors: S. Skoko, M. Ambrosetti, T. Giovannini, C. Cappelli
+  journal: Molecules, 2020, 25, 5853
+  doi: 10.3390/molecules25245853
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-027-20261124210610.png
+- num: 26
+  year: 2020
+  title: 'Calculation of Linear and Non-linear Electric Response Properties of Systems in Aqueous Solution: A Polarizable
+    Quantum/Classical Approach with Quantum Repulsion Effects'
+  authors: G. Marrazzini, T. Giovannini, F. Egidi, C. Cappelli
+  journal: J. Chem. Theory Comput., 2020, 16, 6993–7004
+  doi: 10.1021/acs.jctc.0c00674
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-026.png
+- num: 25
+  year: 2020
+  title: Theory and algorithms for chiroptical properties and spectroscopies of aqueous systems
+  authors: T. Giovannini, F. Egidi, C. Cappelli
+  journal: Phys. Chem. Chem. Phys., 2020, 22, 22864-22879
+  doi: 10.1039/D0CP04027D
+  areas: [chirality, multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-025.png
+- num: 24
+  year: 2020
+  title: 'Graphene Plasmonics: Fully Atomistic Approach for Realistic Structures'
+  authors: T. Giovannini, L. Bonatti, M. Polini, C. Cappelli
+  journal: J. Phys. Chem. Lett ., 2020, 11, 7595–7602
+  doi: 10.1021/acs.jpclett.0c02051
+  areas: [nanoplasmonics]
+  arxiv: '2004.09851'
+  image: /img/site/toc/pub-024.png
+- num: 23
+  year: 2020
+  title: 'Molecular spectroscopy of aqueous solutions: a theoretical perspective'
+  authors: T. Giovannini, F. Egidi, C. Cappelli
+  journal: Chem. Soc. Rev., 2020, 49, 5664-5677
+  doi: 10.1039/C9CS00464E
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-023.png
+- num: 22
+  year: 2020
+  title: 'eT 1.0: an open source electronic structure program with emphasis on coupled cluster and multilevel methods'
+  authors: S. D. Folkestad, E. F. Kjonstad, R. H. Myhre, J. H. Andersen, A. Balbi, S. Coriani, T. Giovannini, L. Goletto,
+    T. S. Haugland, A. Hutcheson, I.-M. Hoyvik, T. Moitra, A. C. Paul, M. Scavino, A. S. Skeidsvoll, Å. H. Tveten, H. Koch
+  journal: J. Chem. Phys., 2020, 152, 184103
+  doi: 10.1063/5.0004713
+  areas: [electronic-structure]
+  arxiv: '2002.05631'
+  data: 10.5281/zenodo.3666108
+  code: https://gitlab.com/eT-program/eT
+  image: /img/site/software/et-logo.svg
+- num: 21
+  year: 2020
+  title: 'Plasmonic Resonances of Metal Nanoparticles: Atomistic vs. Continuum Approaches'
+  authors: L. Bonatti, G. Gil, T. Giovannini*, S. Corni, C. Cappelli
+  journal: Front. Chem., 2020, 8, 340
+  doi: 10.3389/fchem.2020.00340
+  areas: [nanoplasmonics]
+  image: /img/site/toc/pub-021-20261124210608.png
+- num: 20
+  year: 2020
+  title: 'Absorption Spectra of Xanthines in Aqueous Solution: a Computational Study'
+  authors: S. Gomez, T. Giovannini, C. Cappelli
+  journal: Phys. Chem. Chem. Phys., 2020, 22, 5929-5941
+  doi: 10.1039/C9CP05420K
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-020.png
+- num: 19
+  year: 2019
+  title: A Combined Experimental and Theoretical Study of Optical Rotatory Dispersion for (R)- Glycidyl Methyl Ether in Aqueous
+    Solution
+  authors: F. Egidi, T. Giovannini, G. Del Frate, P. M. Lemler, P. H. Vaccaro, C. Cappelli
+  journal: Phys. Chem. Chem. Phys., 2019, 21, 3644-3655
+  doi: 10.1039/C8CP04445G
+  areas: [chirality, multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-019-20261124210607.png
+- num: 18
+  year: 2019
+  title: 'Electronic transitions for a fully polarizable QM/MM approach based on fluctuating charges and fluctuating dipoles:
+    Linear and corrected linear response regimes'
+  authors: T. Giovannini, R. R. Riso, M. Ambrosetti, A. Puglisi, C. Cappelli
+  journal: J. Chem. Phys., 2019, 151, 174104
+  doi: 10.1063/1.5121396
+  areas: [multiscale-models, computational-spectroscopy]
+  arxiv: '1906.03852'
+  image: /img/e52b8d3cd74c.png
+- num: 17
+  year: 2019
+  title: Quantum Confinement Effects on Solvatochromic Shifts of Molecular Solutes
+  authors: T. Giovannini, M. Ambrosetti, C. Cappelli
+  journal: J. Phys. Chem. Lett., 2019, 10, 5823-5829
+  doi: 10.1021/acs.jpclett.9b02318
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-017.png
+- num: 16
+  year: 2019
+  title: Calculation of IR Spectra with a Fully Polarizable QM/MM Approach Based on Fluctuating Charges and Fluctuating Dipoles
+  authors: T. Giovannini, L. Grazioli, M. Ambrosetti, C. Cappelli
+  journal: J. Chem. Theory Comput., 2019, 15, 5495-5507
+  doi: 10.1021/acs.jctc.9b00574
+  areas: [multiscale-models, computational-spectroscopy]
+  arxiv: '1906.03862'
+  image: /img/site/toc/pub-016.png
+- num: 15
+  year: 2019
+  title: 'Interplay between conformational and solvent effects in UV-visible absorption spectra: curcumin tautomers as a case
+    study'
+  authors: A. Puglisi, T. Giovannini, L. Antonov, C. Cappelli
+  journal: Phys. Chem. Chem. Phys., 2019, 21, 15504-15514
+  doi: 10.1039/C9CP00907H
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-015.png
+- num: 14
+  year: 2019
+  title: Fully Polarizable QM/Fluctuating Charge Approach to Two-Photon Absorption of Aqueous Solutions
+  authors: R. Di Remigio, T. Giovannini†*, M. Ambrosetti, C. Cappelli, L. Frediani
+  journal: J. Chem. Theory Comput., 2019, 15, 4056-4068
+  doi: 10.1021/acs.jctc.9b00305
+  areas: [multiscale-models, computational-spectroscopy]
+  arxiv: '1903.11408'
+  image: /img/site/toc/pub-014.png
+- num: 13
+  year: 2019
+  title: 'Polarizable QM/MM approach with fluctuating charges and fluctuating dipoles: the QM/FQFµ model'
+  authors: T. Giovannini *, A. Puglisi, M. Ambrosetti, C. Cappelli
+  journal: J. Chem. Theory Comput., 2019, 15, 2233-2245
+  doi: 10.1021/acs.jctc.8b01149
+  areas: [multiscale-models]
+  image: /img/site/toc/pub-013.png
+- num: 12
+  year: 2019
+  title: 'Effective yet Reliable Computation of EPR Spectra in Solution by a QM/MM Approach: Interplay Between Electrostatics
+    and Non-electrostatic Effects'
+  authors: T. Giovannini*, P. Lafiosca, B. Chandramouli, V. Barone, C. Cappelli
+  journal: J. Chem. Phys., 2019, 150, 124102
+  doi: 10.1063/1.5080810
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/8bcd162494b7.png
+- num: 11
+  year: 2019
+  title: 'A Classical Picture of Subnanometer Junctions: an Atomistic Drude Approach to Nanoplasmonics'
+  authors: T. Giovannini, M. Rosa, S. Corni, C. Cappelli
+  journal: Nanoscale, 2019, 11, 6004-6015
+  doi: 10.1039/C8NR09134J
+  areas: [nanoplasmonics]
+  arxiv: '1905.00896'
+  image: /img/site/toc/pub-011.png
+- num: 10
+  year: 2019
+  title: 'Simulating vertical excitation energies of solvated dyes: From continuum to polarizable discrete modeling'
+  authors: T. Giovannini*, M. Macchiagodena, M. Ambrosetti, A. Puglisi, P. Lafiosca, G.Lo Gerfo, F. Egidi, C. Cappelli
+  journal: Int. J. Quantum Chem., 2019, e25684
+  doi: 10.1002/qua.25684
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-010.png
+- num: 9
+  year: 2018
+  title: A polarizable embedding approach to second harmonic generation (SHG) of molecular systems in aqueous solutions
+  authors: T. Giovannini, M. Ambrosetti, C. Cappelli
+  journal: Theor. Chem. Acc., 2018, 137, 74
+  doi: 10.1007/s00214-018-2247-7
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-009.png
+- num: 8
+  year: 2018
+  title: Effective computational route towards vibrational optical activity spectra of chiral molecules in aqueous solution
+  authors: T. Giovannini, G. Del Frate, P. Lafiosca, C. Cappelli
+  journal: Phys. Chem. Chem. Phys., 2018, 20, 9181-9197
+  doi: 10.1039/C8CP00487K
+  areas: [chirality, multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-008.png
+- num: 7
+  year: 2018
+  title: 'Evaluation of Hyperpolarizability from the Solvatochromic Method: Thiophene Containing Push–Pull Cationic Dyes as
+    a Case Study'
+  authors: B. Carlotti, A. Cesaretti, O. Cannelli, T. Giovannini, C. Cappelli, C. Bonaccorso, C. G. Fortuna, F. Elisei, A.
+    Spalletti
+  journal: J. Phys. Chem. C, 2018, 122, 2285-2296
+  doi: 10.1021/acs.jpcc.7b10647
+  areas: [computational-spectroscopy]
+  image: /img/site/toc/pub-007-20261124210606.png
+- num: 6
+  year: 2017
+  title: Understanding the interplay between the solvent and nuclear rearrangements in the negative solvatochromism of a push–pull
+    flexible quinolinium cation
+  authors: O. Cannelli, T. Giovannini, A. Baiardi, B. Carlotti, F. Elisei, C. Cappelli
+  journal: Phys. Chem. Chem. Phys., 2017, 19, 32544-32555
+  doi: 10.1039/C7CP07104C
+  areas: [multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-006.png
+- num: 5
+  year: 2017
+  title: A General Route to Include Pauli Repulsion and Quantum Dispersion Effects in QM/MM Approaches
+  authors: T. Giovannini, P. Lafiosca, C. Cappelli
+  journal: J. Chem. Theory Comput., 2017, 13, 4854-4870
+  doi: 10.1021/acs.jctc.7b00776
+  areas: [multiscale-models]
+  image: /img/site/toc/pub-005.png
+- num: 4
+  year: 2017
+  title: Polarizable Embedding Approach for the Analytical Calculation of Raman and Raman Optical Activity Spectra of Solvated
+    Systems
+  authors: T. Giovannini, M. Olszowka, F. Egidi, J. R. Cheeseman, G. Scalmani, C. Cappelli
+  journal: J. Chem. Theory Comput., 2017, 13, 4421-4435
+  doi: 10.1021/acs.jctc.7b00628
+  areas: [multiscale-models, chirality, computational-spectroscopy]
+  image: /img/site/toc/pub-004.png
+- num: 3
+  year: 2016
+  title: Effective fully polarizable QM/MM approach to model vibrational circular dichroism spectra of systems in aqueous
+    solution
+  authors: T. Giovannini, M. Olszowka, C. Cappelli
+  journal: J. Chem. Theory Comput., 2016, 12, 5483-5492
+  doi: 10.1021/acs.jctc.6b00768
+  areas: [chirality, multiscale-models, computational-spectroscopy]
+  image: /img/site/toc/pub-003.png
+- num: 2
+  year: 2016
+  title: Can the resonance raman optical activity display sign alternation?
+  authors: L. N. Vidal, T. Giovannini, C. Cappelli
+  journal: J. Phys. Chem. Lett., 2016, 7, 3585-3590
+  doi: 10.1021/acs.jpclett.6b01756
+  areas: [computational-spectroscopy, chirality]
+  image: /img/site/toc/pub-002.png
+- num: 1
+  year: 2014
+  title: 'Stereoelectronic, Vibrational, and Environmental Contributions to Polarizabilities of Large Molecular Systems: A
+    Feasible Anharmonic Protocol'
+  authors: F. Egidi, T. Giovannini, M. Piccardo, J. Bloino, C. Cappelli, V. Barone
+  journal: J. Chem. Theory Comput., 2014, 10, 2456-2464
+  doi: 10.1021/ct500210z
+  areas: [computational-spectroscopy]
+  image: /img/site/toc/pub-001.png

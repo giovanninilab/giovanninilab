@@ -1,0 +1,93 @@
+baseURL = "https://www.giovanninilab.it/"
+languageCode = "en"
+title = "GiovanniniLab"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  logo = "/img/site/logo/tglab.png"
+  favicon = "/img/site/logo/tglab-favicon.png"
+  # how many of the most recent news items scroll on the home page
+  homeNewsCount = 12
+
+[[menu.main]]
+  identifier = "home"
+  name = "Home"
+  url = "/"
+  weight = 1
+[[menu.main]]
+  identifier = "research"
+  name = "Research"
+  url = "/research/"
+  weight = 2
+[[menu.main]]
+  identifier = "people"
+  name = "People"
+  url = "/people/"
+  weight = 3
+[[menu.main]]
+  identifier = "tg"
+  parent = "people"
+  name = "Tommaso Giovannini"
+  url = "/people/tommaso-giovannini/"
+  weight = 1
+[[menu.main]]
+  parent = "tg"
+  name = "Awards & honours"
+  url = "/people/tommaso-giovannini/awards/"
+  weight = 1
+[[menu.main]]
+  parent = "tg"
+  name = "Teaching"
+  url = "/people/tommaso-giovannini/teaching/"
+  weight = 2
+[[menu.main]]
+  parent = "tg"
+  name = "Conferences"
+  url = "/people/tommaso-giovannini/conferences/"
+  weight = 3
+[[menu.main]]
+  parent = "tg"
+  name = "Third Mission"
+  url = "/people/tommaso-giovannini/third-mission/"
+  weight = 4
+[[menu.main]]
+  parent = "people"
+  name = "Alberto Barlini"
+  url = "/people/alberto-barlini/"
+  weight = 2
+[[menu.main]]
+  parent = "people"
+  name = "Lina Uribe"
+  url = "/people/lina-uribe/"
+  weight = 3
+[[menu.main]]
+  parent = "people"
+  name = "Lorenzo Antonelli"
+  url = "/people/lorenzo-antonelli/"
+  weight = 4
+[[menu.main]]
+  parent = "people"
+  name = "Nicola Coccia"
+  url = "/people/nicola-coccia/"
+  weight = 5
+[[menu.main]]
+  identifier = "publications"
+  name = "Publications"
+  url = "/publications/"
+  weight = 4
+[[menu.main]]
+  identifier = "software"
+  name = "Software"
+  url = "/software/"
+  weight = 5
+[[menu.main]]
+  identifier = "news"
+  name = "News"
+  url = "/news/"
+  weight = 6
+[[menu.main]]
+  identifier = "contacts"
+  name = "Contacts"
+  url = "/contacts/"
+  weight = 7

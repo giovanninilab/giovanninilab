@@ -1,0 +1,29 @@
+{{ define "main" }}
+{{/* List of entries (image, year, title, text): Awards & honours, Conferences, Third Mission. */}}
+<section class="ar-head">
+  <div class="rs-wrap">
+    <p class="ar-crumb"><a href="{{ .Parent.RelPermalink }}">← {{ .Params.person }}</a></p>
+    <h1 class="ar-title">{{ .Title }}</h1>
+    <p class="en-tabs">{{ range .Parent.Pages.ByWeight }}<a href="{{ .RelPermalink }}"{{ if eq . $ }} class="on"{{ end }}>{{ .Title }}</a>{{ end }}</p>
+  </div>
+</section>
+<section class="aw-list">
+  <div class="rs-wrap">
+    {{ $last := "" }}
+    {{ range .Params.items }}
+      {{ if and $.Params.groupByYear (ne (string .year) $last) }}
+        <h2 class="en-year">{{ .year }}</h2>
+        {{ $last = string .year }}
+      {{ end }}
+    <article class="aw-item">
+      {{ with .image }}<span class="aw-img"><img src="{{ . }}" alt="" loading="lazy"></span>{{ else }}<span class="aw-img aw-img-empty">{{ .year }}</span>{{ end }}
+      <div>
+        {{ if not $.Params.groupByYear }}{{ with .year }}<p class="aw-year">{{ . }}</p>{{ end }}{{ end }}
+        <h2>{{ .title }}</h2>
+        <div class="aw-text">{{ .text | safeHTML }}</div>
+      </div>
+    </article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

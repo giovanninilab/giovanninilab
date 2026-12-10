@@ -1,0 +1,14 @@
+{{/* Returns the news items related to a research area (matching its newsKeywords
+     in title or summary), newest first. Usage: partial "area-news.html" $page */}}
+{{ $out := slice }}{{ $seen := slice }}
+{{ $kws := .Params.newsKeywords | default slice }}
+{{ range site.Data.news }}
+  {{ $hay := lower (printf "%s %s" .title .summary) }}
+  {{ $hit := false }}
+  {{ range $kws }}{{ if in $hay (lower .) }}{{ $hit = true }}{{ end }}{{ end }}
+  {{/* the same event announced twice (e.g. "Invited Talk @ X" before and after) is shown once, the newest.
+       Only for non-paper news: paper titles like "New paper @ arXiv" repeat for different papers. */}}
+  {{ $dup := and (ne .category "Papers") (in $seen .title) }}
+  {{ if and $hit (not $dup) }}{{ $out = $out | append . }}{{ if ne .category "Papers" }}{{ $seen = $seen | append .title }}{{ end }}{{ end }}
+{{ end }}
+{{ return $out }}

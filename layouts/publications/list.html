@@ -1,0 +1,53 @@
+{{ define "main" }}
+{{ $pubs := site.Data.publications }}
+{{ $areas := (site.GetPage "/research").Pages.ByWeight }}
+{{ $years := slice }}
+{{ range $pubs }}{{ if not (in $years .year) }}{{ $years = $years | append .year }}{{ end }}{{ end }}
+{{ $corr := 0 }}{{ range $pubs }}{{ if in .authors "Giovannini*" }}{{ $corr = add $corr 1 }}{{ end }}{{ end }}
+
+{{ partial "page-banner.html" . }}
+
+<div class="nw-bar">
+  <div class="rs-wrap nw-bar-in">
+    <div class="nw-chips pb-chips" role="group" aria-label="Filter by research area">
+      <button class="on" data-cat="">All</button>
+      {{ range $areas }}<button data-cat="{{ .File.ContentBaseName }}">{{ .Params.short | default .Title }}</button>{{ end }}
+    </div>
+    <input class="nw-search" type="search" placeholder="Search papers…" title="Search by title, author or journal" aria-label="Search publications by title, author or journal">
+  </div>
+</div>
+
+<section class="nw-list pb-list">
+  <div class="rs-wrap">
+    {{ range $i, $y := $years }}
+    {{ $inyear := where $pubs "year" $y }}
+    <details class="nw-year"{{ if lt $i 3 }} open{{ end }} data-year="{{ $y }}">
+      <summary><span class="nw-y">{{ $y }}</span><span class="nw-c" data-label="papers">{{ len $inyear }} papers</span></summary>
+      <ol class="pb-items">
+        {{ range $inyear }}
+        {{ $tags := partial "pub-areas.html" . }}
+        <li class="pb-item nw-item" id="pub-{{ .num }}" data-cat="{{ delimit $tags " " }}">
+          <span class="pb-n">{{ .num }}</span>
+          {{ if .doi }}<a class="pb-fig" href="https://doi.org/{{ .doi }}" target="_blank" rel="noopener" title="Open the paper">{{ with .image }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}</a>{{ else }}<span class="pb-fig">{{ with .image }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}</span>{{ end }}
+          <div class="pb-main">
+            <h3>{{ .title }}</h3>
+            <p class="pb-authors">{{ replaceRE `T\. Giovannini\*?` "<b>$0</b>" .authors | safeHTML }}</p>
+            <p class="pb-journal">{{ .journal }}</p>
+            <p class="pb-foot">
+              {{ with .doi }}<a class="ar-doi" href="https://doi.org/{{ . }}" target="_blank" rel="noopener">DOI ↗</a>{{ end }}
+              {{ with .arxiv }}<a class="ar-doi" href="https://arxiv.org/abs/{{ . }}" target="_blank" rel="noopener">arXiv ↗</a>{{ end }}
+              {{ with .data }}<a class="ar-doi" href="https://doi.org/{{ . }}" target="_blank" rel="noopener" title="Data on Zenodo">Data ↗</a>{{ end }}
+              {{ with .code }}<a class="ar-doi" href="{{ . }}" target="_blank" rel="noopener" title="Source code">{{ if in . "gitlab.com" }}GitLab{{ else if in . "github.com" }}GitHub{{ else }}Code{{ end }} ↗</a>{{ end }}
+              {{ range $tags }}{{ with site.GetPage (printf "research/%s" .) }}<a class="pb-tag" href="{{ .RelPermalink }}">{{ .Params.short | default .Title }}</a>{{ end }}{{ end }}
+            </p>
+          </div>
+        </li>
+        {{ end }}
+      </ol>
+    </details>
+    {{ end }}
+    <p class="nw-empty" hidden>No publications match your search.</p>
+    <p class="pb-profiles">Also on: {{ range .Params.profiles }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</p>
+  </div>
+</section>
+{{ end }}

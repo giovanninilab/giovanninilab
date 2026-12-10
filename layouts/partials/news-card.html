@@ -1,0 +1,13 @@
+{{/* One news card. Context: a news item from data/news.yaml.
+     Links to the item on the News page. */}}
+<a class="nc-card" href="/news/#{{ .id }}" data-cat="{{ .category }}">
+  <span class="nc-img{{ if not .image }} nc-noimg{{ end }}">
+    {{ with .image }}<img src="{{ . }}" alt="" loading="lazy">{{ else }}<span>{{ .category }}</span>{{ end }}
+  </span>
+  <span class="nc-body">
+    <span class="nc-meta"><span class="nc-year">{{ .year }}</span><span class="nc-cat">{{ .category }}</span></span>
+    <span class="nc-title">{{ .title }}</span>
+    <span class="nc-text">{{ .summary | truncate 140 }}</span>
+    <span class="nc-more">Read more →</span>
+  </span>
+</a>

@@ -1,0 +1,87 @@
+{{ define "main" }}
+{{ partial "home-hero.html" . }}
+
+{{/* ---------- Group description + scrolling research areas ---------- */}}
+<section class="hm-research carousel" id="home-intro">
+  <div class="rs-wrap">
+    <div class="hm-intro-row">
+      <div class="hm-intro-wrap">
+        {{ with .Params.ledeLead }}<p class="hm-intro-lead">{{ . }}</p>{{ end }}
+        <p class="hm-intro">{{ .Params.lede }}</p>
+      </div>
+      <a class="hm-intro-logo" href="https://web.uniroma2.it" target="_blank" rel="noopener"><img src="/img/site/research/torvergata.png" alt="University of Rome Tor Vergata"></a>
+    </div>
+    <div class="nc-stage">
+    <button class="nc-arrow nc-prev" aria-label="Previous">←</button>
+    <button class="nc-arrow nc-next" aria-label="Next">→</button>
+    <div class="nc-track" tabindex="0" aria-label="Research areas">
+      {{ range (site.GetPage "/research").Pages.ByWeight }}
+      <a class="nc-card hm-area-card" href="{{ .RelPermalink }}">
+        <span class="nc-img"><img src="{{ .Params.image }}" alt="" loading="lazy"></span>
+        <span class="nc-body">
+          <span class="nc-title">{{ .Title }}</span>
+          <span class="nc-text">{{ .Params.summary | truncate 150 }}</span>
+          <span class="nc-more">Explore →</span>
+        </span>
+      </a>
+      {{ end }}
+    </div>
+    </div>
+    <div class="nc-dots" aria-hidden="true"></div>
+    <p class="hm-cta"><a class="hm-btn" href="/research/">All research →</a></p>
+  </div>
+</section>
+
+{{/* ---------- News carousel ---------- */}}
+{{ $news := first (site.Params.homeNewsCount | default 12) site.Data.news }}
+<section class="hm-news carousel">
+  <div class="rs-wrap">
+    <div class="hm-news-head">
+      <div>
+        <p class="rs-eyebrow">Latest</p>
+        <h2 class="hm-title">News</h2>
+      </div>
+    </div>
+    <div class="nc-stage">
+    <button class="nc-arrow nc-prev" aria-label="Previous news">←</button>
+    <button class="nc-arrow nc-next" aria-label="Next news">→</button>
+    <div class="nc-track" tabindex="0" aria-label="Latest news">
+      {{ range $news }}{{ partial "news-card.html" . }}{{ end }}
+    </div>
+    </div>
+    <div class="nc-dots" aria-hidden="true"></div>
+    <p class="hm-cta"><a class="hm-btn hm-btn-ghost" href="/news/">All news →</a></p>
+  </div>
+</section>
+
+{{/* ---------- Latest publications: the 3 newest papers (top of data/publications.yaml), fixed ---------- */}}
+<section class="hm-pubs">
+  <div class="rs-wrap">
+    <p class="rs-eyebrow">Latest</p>
+    <h2 class="hm-title">Publications</h2>
+    <div class="hm-pubs-grid">
+      {{ range first 3 site.Data.publications }}
+      <a class="nc-card" href="https://doi.org/{{ .doi }}" target="_blank" rel="noopener">
+        {{ with .image }}<span class="nc-img"><img src="{{ . }}" alt="" loading="lazy"></span>{{ end }}
+        <span class="nc-body">
+          <span class="nc-year">{{ .journal }}</span>
+          <span class="nc-title">{{ .title }}</span>
+          <span class="nc-text">{{ .authors | replaceRE `\*` "" }}</span>
+          <span class="nc-more">Read the paper ↗</span>
+        </span>
+      </a>
+      {{ end }}
+    </div>
+    <p class="hm-cta"><a class="hm-btn hm-btn-ghost" href="/publications/">All publications →</a></p>
+  </div>
+</section>
+
+{{/* ---------- Funding ---------- */}}
+<section class="fd-sec hm-funding">
+  <div class="rs-wrap">
+    <p class="rs-eyebrow">Supported by</p>
+    <h2 class="hm-title">Funding</h2>
+    {{ partial "funding-cards.html" . }}
+  </div>
+</section>
+{{ end }}

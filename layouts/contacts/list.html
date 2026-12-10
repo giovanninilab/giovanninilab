@@ -1,0 +1,39 @@
+{{ define "main" }}
+{{ partial "page-banner.html" . }}
+{{ $p := .Params }}
+{{ $tg := site.GetPage "/people/tommaso-giovannini" }}
+<section class="ct-sec">
+  <div class="rs-wrap ct-grid">
+    <div class="ct-card">
+      <div class="ct-person">
+        {{ with $tg }}<img class="ct-photo" src="{{ .Params.photo }}" alt="{{ $p.person }}">{{ end }}
+        <div>
+          <h2>{{ $p.person }}</h2>
+          <p class="ct-role">{{ $p.role }}</p>
+        </div>
+      </div>
+      <dl class="ct-list">
+        <dt>Email</dt>
+        <dd>{{ range $p.emails }}<a href="mailto:{{ . }}">{{ . }}</a>{{ end }}</dd>
+        <dt>Phone</dt>
+        <dd><a href="tel:{{ replace $p.phone " " "" }}">{{ $p.phone }}</a></dd>
+        <dt>Office</dt>
+        <dd>{{ $p.office }}<br>{{ $p.department }}</dd>
+      </dl>
+      {{ with $tg }}{{ with .Params.links }}
+      <p class="pr-links ct-links">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</p>
+      {{ end }}{{ end }}
+    </div>
+    <div class="ct-where">
+      <p class="rs-eyebrow">Where we are</p>
+      <h2>{{ $p.department }}<br><span>{{ $p.university }}</span></h2>
+      <p class="ct-addr">{{ delimit $p.address "<br>" | safeHTML }}</p>
+      <div class="ct-map" id="contact-map" data-lat="{{ $p.lat }}" data-lon="{{ $p.lon }}"
+           data-label="{{ $p.department }}, {{ $p.university }}" aria-label="Map"></div>
+      <p class="ct-dir"><a class="hm-btn" href="https://www.google.com/maps/search/?api=1&query={{ $p.mapsQuery | urlquery }}" target="_blank" rel="noopener">Get directions ↗</a></p>
+    </div>
+  </div>
+</section>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+{{ end }}
