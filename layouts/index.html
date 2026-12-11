@@ -9,7 +9,10 @@
         {{ with .Params.ledeLead }}<p class="hm-intro-lead">{{ . }}</p>{{ end }}
         <p class="hm-intro">{{ .Params.lede }}</p>
       </div>
-      <a class="hm-intro-logo" href="https://web.uniroma2.it" target="_blank" rel="noopener"><img src="/img/site/research/torvergata.png" alt="University of Rome Tor Vergata"></a>
+      <div class="hm-intro-side">
+        <a class="hm-intro-logo" href="https://web.uniroma2.it" target="_blank" rel="noopener"><img src="/img/site/research/torvergata.png" alt="University of Rome Tor Vergata"></a>
+        <a class="hm-btn hm-join" href="/people/#join">Join us →</a>
+      </div>
     </div>
     <div class="nc-stage">
     <button class="nc-arrow nc-prev" aria-label="Previous">←</button>
@@ -54,13 +57,16 @@
   </div>
 </section>
 
-{{/* ---------- Latest publications: the 3 newest papers (top of data/publications.yaml), fixed ---------- */}}
-<section class="hm-pubs">
+{{/* ---------- Latest publications: the newest papers (top of data/publications.yaml), carousel like the news ---------- */}}
+<section class="hm-pubs carousel">
   <div class="rs-wrap">
     <p class="rs-eyebrow">Latest</p>
     <h2 class="hm-title">Publications</h2>
-    <div class="hm-pubs-grid">
-      {{ range first 3 site.Data.publications }}
+    <div class="nc-stage">
+    <button class="nc-arrow nc-prev" aria-label="Previous papers">←</button>
+    <button class="nc-arrow nc-next" aria-label="Next papers">→</button>
+    <div class="nc-track" tabindex="0" aria-label="Latest publications">
+      {{ range first (site.Params.homePubsCount | default 9) site.Data.publications }}
       <a class="nc-card" href="https://doi.org/{{ .doi }}" target="_blank" rel="noopener">
         {{ with .image }}<span class="nc-img"><img src="{{ . }}" alt="" loading="lazy"></span>{{ end }}
         <span class="nc-body">
@@ -72,6 +78,8 @@
       </a>
       {{ end }}
     </div>
+    </div>
+    <div class="nc-dots" aria-hidden="true"></div>
     <p class="hm-cta"><a class="hm-btn hm-btn-ghost" href="/publications/">All publications →</a></p>
   </div>
 </section>

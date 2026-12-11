@@ -9,6 +9,8 @@ disableKinds = ["taxonomy", "term", "RSS"]
   favicon = "/img/site/logo/tglab-favicon.png"
   # how many of the most recent news items scroll on the home page
   homeNewsCount = 12
+  # how many of the most recent papers scroll on the home page
+  homePubsCount = 9
 
 [services.googleAnalytics]
   ID = "G-33RGHXVH07"

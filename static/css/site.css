@@ -841,10 +841,8 @@ a.rs-fig, .rs-fig > a { display: block; }
 /* home: latest publications, 3 fixed cards */
 .hm-pubs { background: #fff; padding: 44px 0 40px; }
 .hm-pubs .hm-title { margin-bottom: 20px; }
-.hm-pubs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; padding: 6px 2px 18px; }
-.hm-pubs-grid .nc-img { height: auto; aspect-ratio: 3.25 / 1.75; }
-.hm-pubs-grid .nc-year { letter-spacing: .5px; }
-@media (max-width: 900px) { .hm-pubs-grid { grid-template-columns: 1fr; } }
+.hm-pubs .nc-img { height: auto; aspect-ratio: 3.25 / 1.75; }
+.hm-pubs .nc-year { letter-spacing: .5px; }
 .hm-funding .hm-title { margin-bottom: 24px; }
 .pr-all { margin: 14px 0 0; }
 .pr-all a { font-family: Roboto, sans-serif; font-weight: 700; color: var(--accent); text-decoration: none; }
@@ -1003,7 +1001,7 @@ a.pb-fig:hover { border-color: var(--gold); box-shadow: 0 6px 18px rgba(15,22,38
 .nc-next.nc-arrow { right: -18px; }
 @media (max-width: 1240px) { .nc-prev.nc-arrow { left: 6px; } .nc-next.nc-arrow { right: 6px; } }
 @media (max-width: 600px) { .nc-arrow { width: 38px; height: 38px; font-size: 15px; } }
-@media (max-width: 700px) { .hm-intro { text-align: left; } .hm-intro-wrap { padding-left: 16px; } }
+@media (max-width: 700px) { .hm-intro { text-align: justify; font-size: 12pt; line-height: 1.7; } .hm-intro-wrap { padding-left: 16px; } }
 
 /* home hero: background sharp, very slightly darkened */
 .hm-hero { overflow: hidden; }
@@ -1044,18 +1042,18 @@ html { scroll-behavior: smooth; }
 /* Software page: license badge next to the code name */
 .sw-license { display: inline-block; vertical-align: middle; margin-left: 10px; padding: 3px 11px; border-radius: 999px; background: #e8f3ec; color: #2e7d4f; font-family: Roboto, sans-serif; font-size: 9pt; font-weight: 700; letter-spacing: 1px; }
 
-/* home: latest papers and funding scroll sideways on tablets/phones, like the news */
+/* home: funding cards scroll sideways on tablets/phones, like the news */
 @media (max-width: 900px) {
-  .hm-pubs-grid, .hm-funding .fd-grid {
+  .hm-funding .fd-grid {
     grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc((100% - 16px) / 2);
     gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
     padding: 6px 2px 18px;
   }
-  .hm-pubs-grid::-webkit-scrollbar, .hm-funding .fd-grid::-webkit-scrollbar { display: none; }
-  .hm-pubs-grid > *, .hm-funding .fd-grid > * { scroll-snap-align: start; }
+  .hm-funding .fd-grid::-webkit-scrollbar { display: none; }
+  .hm-funding .fd-grid > * { scroll-snap-align: start; }
 }
 @media (max-width: 600px) {
-  .hm-pubs-grid, .hm-funding .fd-grid { grid-auto-columns: 85%; }
+  .hm-funding .fd-grid { grid-auto-columns: 85%; }
 }
 
 /* publications: profile links (ORCID, Scholar, ...) in the banner, like "Funded by" on Research */
@@ -1093,3 +1091,9 @@ html { scroll-behavior: smooth; }
   .mainnav .has-sub:hover > .sub,
   .mainnav .has-sub:focus-within > .sub { display: none; }
 }
+
+/* home intro: "Join us" button under the Tor Vergata logo (goes to the join box on People) */
+.hm-intro-side { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.hm-join { font-weight: 700; padding: 10px 24px; }
+.pp-join { scroll-margin-top: calc(var(--topbar-h) + 24px); }
+@media (max-width: 800px) { .hm-intro-side { flex-direction: row; justify-content: space-between; } }
