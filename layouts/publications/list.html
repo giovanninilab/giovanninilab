@@ -5,7 +5,15 @@
 {{ range $pubs }}{{ if not (in $years .year) }}{{ $years = $years | append .year }}{{ end }}{{ end }}
 {{ $corr := 0 }}{{ range $pubs }}{{ if in .authors "Giovannini*" }}{{ $corr = add $corr 1 }}{{ end }}{{ end }}
 
-{{ partial "page-banner.html" . }}
+<section class="pg-banner pg-banner-fund" style="background-image:url(/img/site/banner.jpg)">
+  <h1>{{ .Title }}</h1>
+  {{ with .Params.profiles }}
+  <div class="rs-wrap">
+    <p class="rs-fund-h">Also on</p>
+    <p class="pb-profiles">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</p>
+  </div>
+  {{ end }}
+</section>
 
 <div class="nw-bar">
   <div class="rs-wrap nw-bar-in">
@@ -47,7 +55,6 @@
     </details>
     {{ end }}
     <p class="nw-empty" hidden>No publications match your search.</p>
-    <p class="pb-profiles">Also on: {{ range .Params.profiles }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</p>
   </div>
 </section>
 {{ end }}

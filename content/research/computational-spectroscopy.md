@@ -3,10 +3,10 @@ title: "Computational spectroscopy"
 short: "Spectroscopy"
 weight: 3
 summary: "Computational spectroscopy is an invaluable tool to both accurately reproduce the spectra of molecular systems and provide a rationalization for the underlying physics."
-image: "/img/site/research/computational-spectroscopy.png"
-caption: "Raman spectra in complex environments, from molecules in solution to surface-enhanced Raman scattering."
-figref: "J. Phys. Chem. Lett. 2025, 16, 3106"
-figdoi: "10.1021/acs.jpclett.4c03591"
+image: "/img/site/research/computational-spectroscopy-csr2020.jpg"
+caption: "Spectroscopies of a molecule in aqueous solution, from UV/Vis and ECD to IR and Raman."
+figref: "Chem. Soc. Rev. 2020, 49, 5664"
+figdoi: "10.1039/C9CS00464E"
 related: ["multiscale-models", "chirality", "surface-enhanced-spectroscopies"]
 newsKeywords: ["spectroscop", "spectra", "raman", "uv/vis", "colorant", "neutron", "conformational sampling", "excitation energ", "optical", "vibrational", "infrared", "fluorescence", "two-photon", "vibronic", "goldene", "golden plasmonics", "cyclocarbon"]
 papers:
