@@ -40,7 +40,8 @@ document.querySelectorAll('.gs-carousel').forEach(function (car) {
   if (imgs.length > 1) restart();
 });
 
-// Carousels (home: research areas, news): several cards visible, auto-advance, arrows, dots
+// Carousels (home: research areas, news): several cards visible, arrows, dots (no autoplay)
+var AUTOPLAY = false;
 document.querySelectorAll('.carousel').forEach(function (box) {
   var track = box.querySelector('.nc-track');
   if (!track) return;
@@ -77,6 +78,7 @@ document.querySelectorAll('.carousel').forEach(function (box) {
   }
   function restart() {
     clearInterval(timer);
+    if (!AUTOPLAY) return;  // autoplay switched off on 11/12/2026 (user's choice); arrows, dots and swipe remain
     timer = setInterval(function () { if (!paused) go(index() + 1); }, 4500);
   }
   if (prev) prev.addEventListener('click', function () { go(index() - 1); restart(); });

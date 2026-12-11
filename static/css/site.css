@@ -1086,3 +1086,10 @@ html { scroll-behavior: smooth; }
 .ck-btn:hover { background: #fff; color: var(--ink); }
 .ft-ck { color: inherit; text-decoration: underline; }
 @media (max-width: 600px) { .ck { flex-direction: column; align-items: stretch; gap: 12px; } .ck-btns .ck-btn { flex: 1; } }
+
+/* phone/tablet menu: only the top-level items (People without the list of people below it) */
+@media (max-width: 900px) {
+  .mainnav .has-sub > .sub,
+  .mainnav .has-sub:hover > .sub,
+  .mainnav .has-sub:focus-within > .sub { display: none; }
+}
