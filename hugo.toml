@@ -10,6 +10,9 @@ disableKinds = ["taxonomy", "term", "RSS"]
   # how many of the most recent news items scroll on the home page
   homeNewsCount = 12
 
+[services.googleAnalytics]
+  ID = "G-33RGHXVH07"
+
 [[menu.main]]
   identifier = "home"
   name = "Home"

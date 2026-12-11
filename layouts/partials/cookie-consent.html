@@ -1,0 +1,52 @@
+{{/* Cookie banner: Google Analytics is loaded ONLY after "Accept".
+     The GA ID comes from [services.googleAnalytics] in hugo.toml and is used only in the production build,
+     so the local preview shows the banner but never loads Analytics. */}}
+{{ $ga := "" }}{{ if hugo.IsProduction }}{{ $ga = site.Config.Services.GoogleAnalytics.ID }}{{ end }}
+<div class="ck" id="ck" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden>
+  <p class="ck-text">We use Google Analytics cookies to understand how visitors use this site. They are set only if you accept; you can change your choice at any time from "Cookie settings" at the bottom of the page.</p>
+  <div class="ck-btns">
+    <button type="button" class="ck-btn" data-ck="denied">Reject</button>
+    <button type="button" class="ck-btn" data-ck="granted">Accept</button>
+  </div>
+</div>
+<script>
+(function () {
+  var GA = "{{ $ga }}", KEY = "tg-cookie-consent", box = document.getElementById("ck");
+  function loadGA() {
+    if (!GA || window.gtag) return;
+    var s = document.createElement("script");
+    s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag("js", new Date()); gtag("config", GA);
+  }
+  function clearGA() {
+    document.cookie.split(";").forEach(function (c) {
+      var n = c.split("=")[0].trim();
+      if (n.indexOf("_ga") === 0) {
+        var past = "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+        document.cookie = n + past;
+        document.cookie = n + past + "; domain=" + location.hostname.replace(/^www\./, ".");
+      }
+    });
+  }
+  function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  var choice = get();
+  if (choice === "granted") loadGA(); else if (choice !== "denied") box.hidden = false;
+  box.addEventListener("click", function (e) {
+    var v = e.target.getAttribute("data-ck"); if (!v) return;
+    set(v); box.hidden = true;
+    if (v === "granted") loadGA(); else clearGA();
+  });
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest || !e.target.closest("[data-ck-open]")) return;
+    e.preventDefault();
+    var was = get();
+    try { localStorage.removeItem(KEY); } catch (err) {}
+    if (was === "granted") { clearGA(); location.reload(); return; }
+    box.hidden = false;
+  });
+})();
+</script>

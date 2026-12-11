@@ -16,6 +16,7 @@
     {{ block "main" . }}{{ end }}
   </main>
   <footer>{{ partial "gs-footer.html" . }}</footer>
+  {{ partial "cookie-consent.html" . }}
   <script src="{{ "js/site.js" | relURL }}?v={{ (os.Stat "static/js/site.js").ModTime.Unix }}" defer></script>
 </body>
 </html>
