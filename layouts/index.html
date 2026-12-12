@@ -1,8 +1,8 @@
 {{ define "main" }}
 {{ partial "home-hero.html" . }}
 
-{{/* ---------- Group description + scrolling research areas ---------- */}}
-<section class="hm-research carousel" id="home-intro">
+{{/* ---------- Group description ---------- */}}
+<section class="hm-intro-sec" id="home-intro">
   <div class="rs-wrap">
     <div class="hm-intro-row">
       <div class="hm-intro-wrap">
@@ -13,6 +13,19 @@
         <a class="hm-intro-logo" href="https://web.uniroma2.it" target="_blank" rel="noopener"><img src="/img/site/research/torvergata.png" alt="University of Rome Tor Vergata"></a>
         <a class="hm-btn hm-join" href="/people/#join">Join us →</a>
       </div>
+    </div>
+  </div>
+</section>
+
+{{/* ---------- Research areas carousel ---------- */}}
+<section class="hm-research carousel">
+  <div class="rs-wrap">
+    <div class="hm-news-head hm-sec-head">
+      <div>
+        <p class="rs-eyebrow">Explore</p>
+        <h2 class="hm-title">Research</h2>
+      </div>
+      <a class="hm-viewall" href="/research/">View all →</a>
     </div>
     <div class="nc-stage">
     <button class="nc-arrow nc-prev" aria-label="Previous">←</button>
@@ -28,10 +41,10 @@
         </span>
       </a>
       {{ end }}
+      {{ partial "carousel-all.html" (dict "href" "/research/" "title" "Research") }}
     </div>
     </div>
     <div class="nc-dots" aria-hidden="true"></div>
-    <p class="hm-cta"><a class="hm-btn" href="/research/">All research →</a></p>
   </div>
 </section>
 
@@ -44,24 +57,30 @@
         <p class="rs-eyebrow">Latest</p>
         <h2 class="hm-title">News</h2>
       </div>
+      <a class="hm-viewall" href="/news/">View all →</a>
     </div>
     <div class="nc-stage">
     <button class="nc-arrow nc-prev" aria-label="Previous news">←</button>
     <button class="nc-arrow nc-next" aria-label="Next news">→</button>
     <div class="nc-track" tabindex="0" aria-label="Latest news">
       {{ range $news }}{{ partial "news-card.html" . }}{{ end }}
+      {{ partial "carousel-all.html" (dict "href" "/news/" "title" "News") }}
     </div>
     </div>
     <div class="nc-dots" aria-hidden="true"></div>
-    <p class="hm-cta"><a class="hm-btn hm-btn-ghost" href="/news/">All news →</a></p>
   </div>
 </section>
 
 {{/* ---------- Latest publications: the newest papers (top of data/publications.yaml), carousel like the news ---------- */}}
 <section class="hm-pubs carousel">
   <div class="rs-wrap">
-    <p class="rs-eyebrow">Latest</p>
-    <h2 class="hm-title">Publications</h2>
+    <div class="hm-news-head hm-sec-head">
+      <div>
+        <p class="rs-eyebrow">Latest</p>
+        <h2 class="hm-title">Publications</h2>
+      </div>
+      <a class="hm-viewall" href="/publications/">View all →</a>
+    </div>
     <div class="nc-stage">
     <button class="nc-arrow nc-prev" aria-label="Previous papers">←</button>
     <button class="nc-arrow nc-next" aria-label="Next papers">→</button>
@@ -77,10 +96,10 @@
         </span>
       </a>
       {{ end }}
+      {{ partial "carousel-all.html" (dict "href" "/publications/" "title" "Publications") }}
     </div>
     </div>
     <div class="nc-dots" aria-hidden="true"></div>
-    <p class="hm-cta"><a class="hm-btn hm-btn-ghost" href="/publications/">All publications →</a></p>
   </div>
 </section>
 

@@ -1097,3 +1097,32 @@ html { scroll-behavior: smooth; }
 .hm-join { font-weight: 700; padding: 10px 24px; }
 .pp-join { scroll-margin-top: calc(var(--topbar-h) + 24px); }
 @media (max-width: 800px) { .hm-intro-side { flex-direction: row; justify-content: space-between; } }
+
+/* home carousels: last card "All research / All news / All publications" */
+.nc-all { background: var(--ink); color: #fff; justify-content: center; }
+.nc-all:hover { background: var(--ink-2); }
+.nc-all-in { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  flex: 1; padding: 30px 20px; text-align: center; }
+.nc-all-arrow { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%;
+  background: var(--gold); color: var(--ink); font-size: 26px; font-weight: 700; transition: transform .25s; }
+.nc-all:hover .nc-all-arrow { transform: translateX(6px); }
+.nc-all-title { font-family: Roboto, sans-serif; font-weight: 700; font-size: 17pt; }
+.nc-all-sub { font-size: 10.5pt; color: rgba(255,255,255,.7); }
+
+/* home: "View all →" link on the right of each section title (replaces the big buttons under the carousels) */
+.hm-sec-head { margin-bottom: 22px; }
+.hm-sec-head .hm-title, .hm-news-head .hm-title { margin-bottom: 0; }
+.hm-viewall { flex: none; margin-bottom: 4px; padding: 11px 26px; border-radius: 999px; border: 2px solid var(--ink);
+  color: var(--ink); text-decoration: none; font-family: Roboto, sans-serif; font-weight: 700; font-size: 12pt;
+  transition: background .2s, color .2s; }
+.hm-viewall:hover { background: var(--ink); color: #fff; }
+.nc-dots { margin-bottom: 4px; }
+@media (max-width: 600px) { .hm-viewall { padding: 8px 18px; font-size: 10.5pt; } }
+
+/* home: intro and research areas are separate sections; backgrounds alternate white / light grey */
+.hm-intro-sec { background: #fff; padding: 50px 0 34px; }
+.hm-intro-sec .hm-intro-row { margin-bottom: 0; }
+.hm-research { background: var(--paper); padding: 44px 0 40px; }
+.hm-news { background: #fff; }
+.hm-pubs { background: var(--paper); }
+.hm-funding { background: #fff; }
