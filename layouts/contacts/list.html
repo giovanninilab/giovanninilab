@@ -9,7 +9,7 @@
         {{ with $tg }}<img class="ct-photo" src="{{ .Params.photo }}" alt="{{ $p.person }}">{{ end }}
         <div>
           <h2>{{ $p.person }}</h2>
-          <p class="ct-role">{{ $p.role }}</p>
+          <p class="ct-role">{{ replace $p.role " · " "<br>" | safeHTML }}</p>
         </div>
       </div>
       <dl class="ct-list">
