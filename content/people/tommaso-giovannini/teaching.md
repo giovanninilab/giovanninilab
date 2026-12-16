@@ -4,16 +4,35 @@ weight: 2
 title: Teaching
 person: Tommaso Giovannini
 years:
+- year: 2026/27
+  courses:
+  - title: Multiscale quantum-classical methods in condensed matter physics
+    details: For PhD students in Physics, University of Rome Tor Vergata, IT (24 h)
+  - title: Informatics for Materials Science
+    details: For undergraduate students in Materials Science, University of Rome Tor Vergata, IT (72 h)
+  - title: Materials Science
+    details: For master students in Physics (curriculum Physics of Complex Systems and
+      Big Data), University of Rome Tor Vergata, IT (module, 24 h)
+  - title: Introduction to Quantum Mechanics
+    details: For undergraduate students in Materials Science, University of Rome Tor Vergata,
+      IT (module, 8 h)
+- year: 2025/26
+  courses:
+  - title: Informatics
+    details: For undergraduate students in Materials Science, University of Rome Tor Vergata, IT (72 h)
+  - title: Mathematical Methods
+    details: For undergraduate students in Materials Science, University of Rome Tor Vergata,
+      IT (module, 18 h)
 - year: 2024/25
   courses:
   - title: Advanced computational techniques for the first principles design of new energy materials
     details: For PhD students in Physics, University of Rome Tor Vergata, IT (16h)
   - title: General Chemistry
-    details: For undergraduate students in Materials Science, University of Rome Tor Vergata, IT (12h)
+    details: For undergraduate students in Materials Science, University of Rome Tor Vergata, IT (tutor, 12 h)
   - title: Linear Algebra
-    details: For undergraduate students in Physics, University of Rome Tor Vergata, IT (8h)
+    details: For undergraduate students in Physics, University of Rome Tor Vergata, IT (tutor, 8 h)
   - title: Calculus I
-    details: For undergraduate students in Materials Science, University of Rome Tor Vergata, IT (20h)
+    details: For undergraduate students in Materials Science, University of Rome Tor Vergata, IT (tutor, 20 h)
 - year: 2023/24
   courses:
   - title: Summer School on Molecular Dynamics for Material Science, Nanotechnology and Biophysics
@@ -43,12 +62,11 @@ years:
 - year: 2017/18
   courses:
   - title: Theoretical Chemistry Complements
-    details: Teaching Assistant (Tutor, course led by Prof. C. Cappelli; 40 h), SNS, Pisa, IT
+    details: For undergraduate students, SNS, Pisa, IT (tutor, 40 h)
 - year: 2016/17
   courses:
-  - title: Computational Nanosciences (Prof. C. Cappelli)
-    details: Teaching Assistant (Tutor, course led by Prof. C. Cappelli; 25 h). Master's Degree in Materials and
-      Nanotechnology, University of Pisa, Pisa, IT
+  - title: Computational Nanosciences
+    details: For master students in Materials and Nanotechnology, University of Pisa, IT (tutor, 25 h)
 - year: '2016'
   courses:
   - title: SMART Winter School
