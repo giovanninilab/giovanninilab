@@ -2,6 +2,22 @@
 # Fields: id (anchor, any unique text), year, category (Papers | Talks & events | Awards & honours | Group | Other),
 #         title, summary (one or two sentences, shown on cards), body (HTML, optional),
 #         image (path under static/, optional), link (external URL, optional), featured (true/false, optional)
+- id: arxiv-resonance-raman-2026
+  year: 2026
+  category: Papers
+  title: New paper @ arXiv
+  summary: Our paper on analytical Resonance Raman spectra from damped response theory, from molecules to plasmonic systems, is out @arXiv
+  body: <p>Our paper on analytical Resonance Raman spectra from damped response theory, from molecules to plasmonic systems, is out @arXiv</p>
+  image: /img/site/news/arxiv-2612-38686.png
+  link: https://arxiv.org/abs/2612.38686
+- id: wires-vibrational-2026
+  year: 2026
+  category: Papers
+  title: Paper @ WIREs Comput. Mol. Sci.
+  summary: Our review on multiscale modeling for vibrational spectroscopy in condensed phase is out @WIREs Comput. Mol. Sci.
+  body: <p>Our review on multiscale modeling for vibrational spectroscopy in condensed phase is out @WIREs Comput. Mol. Sci.</p>
+  image: /img/site/toc/pub-098-20261224083125.png
+  link: https://doi.org/10.1002/wcms.70099
 - id: angewandte-somo-2026
   year: 2026
   category: Papers

@@ -4,6 +4,14 @@
 #         arxiv (optional, arXiv id like 2510.12731: adds an "arXiv" button)
 #         data (optional, Zenodo DOI like 10.5281/zenodo.24056364: adds a "Data" button)
 #         code (optional, full URL of the repository, e.g. GitHub: adds a "Code" button)
+- num: 98
+  year: 2026
+  title: Multiscale Modeling for Vibrational Spectroscopy in Condensed Phase
+  authors: T. Giovannini, S. Gómez, C. Cappelli
+  journal: WIREs Comput. Mol. Sci., 2026, 16, e70099
+  doi: 10.1002/wcms.70099
+  areas: [multiscale-models, computational-spectroscopy, chirality]
+  image: /img/site/toc/pub-098-20261224083125.png
 - num: 97
   year: 2026
   title: Electro–Organocatalytic SOMO Activation for Enantioselective Radical–Polar Crossover Reactions
@@ -33,7 +41,7 @@
   year: 2026
   title: Atomistic Nanoplasmonics from Bulk Permittivity
   authors: T. Giovannini*
-  journal: ACS Nanosci. Au, 2026, ASAP
+  journal: ACS Nanosci. Au, 2026, 6, 1140-1151
   doi: 10.1021/acsnanoscienceau.6c00117
   areas: [nanoplasmonics, computational-spectroscopy, chirality]
   data: 10.5281/zenodo.24056364
@@ -42,7 +50,7 @@
   year: 2026
   title: The Electrodynamical Nature of Chiral Nanoplasmonics from the Quantum Regime to the Mesoscale
   authors: V. Saroka, L. Cupellini, N. Maccaferri, A. Fortunelli, T. Giovannini*
-  journal: J. Am. Chem. Soc., 2026, ASAP
+  journal: J. Am. Chem. Soc., 2026, 148, 53202-53212
   doi: 10.1021/jacs.6c07763
   areas: [nanoplasmonics, chirality, computational-spectroscopy]
   arxiv: '2603.26649'

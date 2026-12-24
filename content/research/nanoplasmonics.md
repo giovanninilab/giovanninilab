@@ -13,9 +13,9 @@ papers:
   - ref: "T. Tapani, J. M. Pettersson, N. Henriksson, C. M. Brunner, A. C. Zimmermann, E. Zäll, N. V. Hauff, L. Das, A. Sapunova, G. Balestra, M. Cuscunà, A. De Andres, T. Giovannini, D. Garoli, N. Maccaferri, <em>Morphology-modified contributions of electronic transitions to the optical response of plasmonic nanoporous gold metamaterial</em>, Nat. Commun. 2026, 17, 829."
     doi: "10.1038/s41467-026-68506-0"
     top: true
-  - ref: "T. Giovannini, <em>Atomistic Nanoplasmonics from Bulk Permittivity</em>, ACS Nanosci. Au 2026."
+  - ref: "T. Giovannini, <em>Atomistic Nanoplasmonics from Bulk Permittivity</em>, ACS Nanosci. Au 2026, 6, 1140."
     doi: "10.1021/acsnanoscienceau.6c00117"
-  - ref: "V. Saroka, L. Cupellini, N. Maccaferri, A. Fortunelli, T. Giovannini, <em>The Electrodynamical Nature of Chiral Nanoplasmonics from the Quantum Regime to the Mesoscale</em>, J. Am. Chem. Soc. 2026."
+  - ref: "V. Saroka, L. Cupellini, N. Maccaferri, A. Fortunelli, T. Giovannini, <em>The Electrodynamical Nature of Chiral Nanoplasmonics from the Quantum Regime to the Mesoscale</em>, J. Am. Chem. Soc. 2026, 148, 53202."
     doi: "10.1021/jacs.6c07763"
   - ref: "T. Giovannini, L. Nicoli, S. Corni, C. Cappelli, <em>The Electric Field Morphology of Plasmonic Picocavities</em>, Nano Lett. 2025, 25, 10802."
     doi: "10.1021/acs.nanolett.5c01999"

@@ -6,12 +6,12 @@ aliases: ["/research/chiral-plasmonics/"]
 summary: "Handedness, from chiral molecules in solution to chiral nanostructures and cavities."
 image: "/img/site/research/chiral-plasmonics.png"
 caption: "From atomistic chiral nanostructures to DNA-origami gold nanorod assemblies: circular dichroism computed with ωFQFμ."
-figref: "J. Am. Chem. Soc. 2026"
+figref: "J. Am. Chem. Soc. 2026, 148, 53202"
 figdoi: "10.1021/jacs.6c07763"
 related: ["computational-spectroscopy", "nanoplasmonics", "electronic-structure"]
 newsKeywords: ["chiral", "circular dichroism", "chiroptical", "optical activity", "optical rotat"]
 papers:
-  - ref: "V. Saroka, L. Cupellini, N. Maccaferri, A. Fortunelli, T. Giovannini, <em>The Electrodynamical Nature of Chiral Nanoplasmonics from the Quantum Regime to the Mesoscale</em>, J. Am. Chem. Soc. 2026."
+  - ref: "V. Saroka, L. Cupellini, N. Maccaferri, A. Fortunelli, T. Giovannini, <em>The Electrodynamical Nature of Chiral Nanoplasmonics from the Quantum Regime to the Mesoscale</em>, J. Am. Chem. Soc. 2026, 148, 53202."
     doi: "10.1021/jacs.6c07763"
     top: true
   - ref: "R. R. Riso, L. Grazioli, E. Ronca, T. Giovannini, H. Koch, <em>Strong Coupling in Chiral Cavities: Nonperturbative Framework for Enantiomer Discrimination</em>, Phys. Rev. X 2023, 13, 031002."
